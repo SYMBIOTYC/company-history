@@ -1696,6 +1696,26 @@
       "label": "Cyborg",
       "url": "https://cyborg-plum.vercel.app",
       "kind": "website"
+    },
+    {
+      "label": "Cloud API Wiki Pages target · live status unverified",
+      "url": "https://symbiotyc.github.io/CLOUD/",
+      "kind": "website",
+      "owner": "SYMBIOTYC",
+      "status": "target-not-verified"
+    },
+    {
+      "label": "3Spine public browser app",
+      "url": "https://vladleopold.github.io/3Spine/",
+      "kind": "website",
+      "owner": "vladleopold"
+    },
+    {
+      "label": "CY gateway API endpoint · health unverified",
+      "url": "https://cy.symbiotyc.workers.dev/v1",
+      "kind": "api",
+      "owner": "SYMBIOTYC",
+      "status": "endpoint-reference"
     }
   ],
   "graph": {
@@ -1901,8 +1921,8 @@
         "kind": "infrastructure",
         "label": "CLOUD COMPUTE",
         "sub": "Linux CI · CPU · VPS classes",
-        "x": 700,
-        "y": 20,
+        "x": 520,
+        "y": 35,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/CLOUD-COMPUTE",
         "description": "Compute federation workstream. Separate execution classes: ephemeral CI, CPU workers and persistent VPS; a repository is not proof of a live worker.",
@@ -1914,7 +1934,7 @@
         "label": "CLOUD CPU",
         "sub": "Dedicated worker class",
         "x": 700,
-        "y": 70,
+        "y": 10,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/CLOUD-CPU",
         "description": "CPU worker class repository; live persistent capacity is not verified.",
@@ -1925,8 +1945,8 @@
         "kind": "infrastructure",
         "label": "CLOUD VPS",
         "sub": "Persistent VPS class",
-        "x": 700,
-        "y": 220,
+        "x": 880,
+        "y": 35,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/CLOUD-VPS",
         "description": "VPS worker class workstream; repository presence does not establish a live VPS.",
