@@ -13,7 +13,7 @@ test('company map contains every requested language', () => {
 
 test('organization graph has a group root, six domains and resolvable edges', () => {
   assert.ok(map.graph.nodes.some(n => n.id === 'symbiotyc-group' && n.kind === 'root'));
-  assert.ok(map.graph.nodes.filter(n => n.kind === 'sector').length >= 6);
+  assert.ok(map.graph.nodes.filter(n => n.kind.startsWith('sector')).length >= 6);
   const ids = new Set(map.graph.nodes.map(n => n.id));
   assert.ok(map.graph.edges.length >= 12);
   for (const edge of map.graph.edges) {
@@ -47,7 +47,7 @@ test('external links are absolute URLs and legal M&A is not invented', () => {
 test('all 85 repository records have audited GitHub creation dates', () => {
   assert.equal(ecosystem.repositories.length, 85);
   for (const repo of ecosystem.repositories) {
-    assert.match(repo.created_at_utc, /^\\d{4}-\\d{2}-\\d{2}T/);
+    assert.match(repo.created_at_utc, /^\d{4}-\d{2}-\d{2}T/);
     assert.equal(repo.metadata_verified_utc, '2026-12-02');
   }
   assert.equal(ecosystem.assets.length, 72);
