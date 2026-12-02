@@ -58,7 +58,8 @@ test('all five site surfaces exist, use the shared locale selector and correct t
     const html = await readFile(new URL('../' + file, import.meta.url), 'utf8');
     assert.ok(html.includes('data-lang-select'), file + ' missing language selector');
     assert.ok(html.includes(theme), file + ' has wrong theme');
-    assert.ok(html.includes('assets/site.js'), file + ' missing app bundle');\n    if (file.startsWith('sectors/')) { assert.ok(html.includes('data-base="../"')); assert.ok(html.includes('id="sectorDetail"')); }
+    assert.ok(html.includes('assets/site.js'), file + ' missing app bundle');
+    if (file.startsWith('sectors/')) { assert.ok(html.includes('data-base="../"')); assert.ok(html.includes('id="sectorDetail"')); }
   }
   const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
   assert.ok(home.includes('id="groupGraph"'));
