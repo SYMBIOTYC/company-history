@@ -216,3 +216,15 @@ test('inventory type, created-date and empty-result labels are translated', asyn
   assert.ok(app.includes("t('createdOn')"), 'created date label must be translated');
   assert.ok(app.includes("t('noMatchingRecords')"), 'empty state must be translated');
 });
+
+
+test('inventory owner scope and evidence labels are localized for all supported locales', async () => {
+  const ownerKeys = ["ownerIndividualUnknown","ownerGroupGovRepoOwner","ownerRelationshipUnverified","ownerSpineGovDocumented","ownerProjectScope","ownerPersonalGroupConfirm","ownerExternalPlatform","ownerPersonalOwnershipUnverified","ownerGroupGovPersonalRepo","ownerEcosystemConfirm","ownerPersonalNotVerified","ownerExternalProvider"];
+  const evidenceKeys = ['evidenceVerified','evidenceUnverified','evidencePartial'];
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  for (const locale of locales) {
+    for (const key of ownerKeys.concat(evidenceKeys)) assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
+  }
+  assert.ok(app.includes('inventoryOwnerLabel(x.owner)'), 'inventory owner scope must be localized');
+  assert.ok(app.includes('inventoryEvidenceLabel(x.evidence)'), 'evidence and visibility labels must be localized');
+});
