@@ -1945,6 +1945,14 @@
       "evidence_type": "Git commit"
     },
     {
+      "date": "2026-08-04",
+      "kind": "model-infrastructure",
+      "title": "CY model repository created",
+      "description": "GitHub metadata confirms creation of the CY-cyborg_model repository. Its description is only “models”; this establishes repository origin, not model release, deployment or ownership of third-party model weights.",
+      "evidence": "https://github.com/SYMBIOTYC/CY-cyborg_model",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
       "date": "2026-08-16",
       "kind": "repository-origin",
       "title": "CYIDE — создан репозиторий",
@@ -1967,6 +1975,14 @@
       "description": "Появился репозиторий Cloudflare Worker, используемый в контуре CY. Дата не доказывает production-запуск endpoint.",
       "evidence": "https://github.com/SYMBIOTYC/cy-api-worker",
       "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-09-06",
+      "kind": "developer-infrastructure",
+      "title": "CY Rust networking and terminal components created",
+      "description": "The tokio-tungstenite, tungstenite-rs and crossterm repositories were created within minutes. Their descriptions call them CY forks or modified variants, but GitHub metadata reports fork=false; therefore they are recorded as separately created repositories, not formal GitHub forks.",
+      "evidence": "https://github.com/SYMBIOTYC/tokio-tungstenite",
+      "evidence_type": "GitHub repository metadata + repository descriptions"
     },
     {
       "date": "2026-10-13",
@@ -2010,11 +2026,11 @@
     },
     {
       "date": "2026-11-27",
-      "kind": "cloud-foundation",
-      "title": "Начало публично зафиксированной Cloud foundation",
-      "description": "Созданы публичные репозитории CLOUD, CLOUD-COMPUTE, CLOUD-CPU и CLOUD-VPS. Их наличие фиксирует проектные workstreams и compute-классы, но не доказывает наличие запущенных persistent workers или VPS.",
-      "evidence": "https://github.com/SYMBIOTYC/CLOUD",
-      "evidence_type": "GitHub repository metadata"
+      "kind": "registry",
+      "title": "Ecosystem Registry — первый инвентаризационный baseline",
+      "description": "Создан канонический реестр активов и репозиториев. Discovery baseline описывал 80 репозиториев и 62 актива; текущий снимок реестра на 2026-12-02 содержит 85 repository records и 72 asset records. Разница отражает последующие дополнения и уточнения, а не число компаний.",
+      "evidence": "https://github.com/SYMBIOTYC/Ecosystem-Registry",
+      "evidence_type": "Registry history"
     },
     {
       "date": "2026-11-27",
@@ -2026,19 +2042,19 @@
     },
     {
       "date": "2026-11-27",
-      "kind": "registry",
-      "title": "Ecosystem Registry — первый инвентаризационный baseline",
-      "description": "Создан канонический реестр активов и репозиториев. Discovery baseline описывал 80 репозиториев и 62 актива; текущий снимок реестра на 2026-12-02 содержит 85 repository records и 72 asset records. Разница отражает последующие дополнения и уточнения, а не число компаний.",
-      "evidence": "https://github.com/SYMBIOTYC/Ecosystem-Registry",
-      "evidence_type": "Registry history"
-    },
-    {
-      "date": "2026-11-27",
       "kind": "plugin-platform",
       "title": "SYMBIOTYC PLUGINS — создан публичный plugin hub",
       "description": "Создан публичный PLUGINS repository и отдельный private backend repository SYMBIOTYC-PLUGINS. Реестр отмечает event contract и read-only CI; production dispatcher ещё не подтверждён.",
       "evidence": "https://github.com/SYMBIOTYC/PLUGINS",
       "evidence_type": "GitHub repository metadata + registry"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "cloud-foundation",
+      "title": "Начало публично зафиксированной Cloud foundation",
+      "description": "Созданы публичные репозитории CLOUD, CLOUD-COMPUTE, CLOUD-CPU и CLOUD-VPS. Их наличие фиксирует проектные workstreams и compute-классы, но не доказывает наличие запущенных persistent workers или VPS.",
+      "evidence": "https://github.com/SYMBIOTYC/CLOUD",
+      "evidence_type": "GitHub repository metadata"
     },
     {
       "date": "2026-12-02",
