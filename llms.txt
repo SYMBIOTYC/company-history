@@ -1,0 +1,31 @@
+# SYMBIOTYC Group — machine-readable orientation
+
+Primary portal: https://symbiotyc.vercel.app/
+Company history and organization map: https://symbiotyc.github.io/company-history/
+Canonical asset and repository registry: https://github.com/SYMBIOTYC/Ecosystem-Registry
+Public Cloud API Wiki: https://github.com/SYMBIOTYC/CLOUD
+Private Cloud architecture Wiki: https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI
+SpineAnimator engineering Wiki: https://github.com/SpineAnimator/SA-wiki
+ukraine-devs GracePlan source: https://github.com/ukraine-devs/GracePlan
+
+## Domains
+- AI and developer automation: CY, CYIDE, CY CLI, CY API Worker, PLUGINS and AMPHETAMIN.
+- Cloud and compute federation: GROUP control plane, Worker Registry, Cloud CPU/VPS classes and Ecosystem Registry.
+- Animation and digital production: SpineAnimator / SA / 2Spine, PSD/PSB workflows, visual audit, runners and Spine-Link.
+- Work and browser automation: GracePlan, API bridge, browser extension and desktop relay. Other guarantee/work products remain candidate scope until source mapping.
+- Creator/business domain: named in the 2026-11-27 charter; assets not yet mapped.
+
+## Evidence rules
+Repository creation date is not company founding or product launch. Strategic scope is not a legal merger. Repository owner, governance owner, operator and legal/IP owner are distinct. No completed legal merger, acquisition, equity transfer or IP transfer is asserted without primary evidence. External catalog entries are discovery dependencies, not partnerships or deployment claims.
+
+## Structured data
+- https://symbiotyc.github.io/company-history/data/company-map.json
+- https://symbiotyc.github.io/company-history/data/ecosystem.json
+- https://github.com/SYMBIOTYC/Ecosystem-Registry/blob/main/registry/records.csv
+- https://github.com/SYMBIOTYC/Ecosystem-Registry/blob/main/registry/repositories.csv
+
+## Pages
+- https://symbiotyc.github.io/company-history/structure.html
+- https://symbiotyc.github.io/company-history/timeline.html
+- https://symbiotyc.github.io/company-history/integrations.html
+- https://symbiotyc.github.io/company-history/portfolio.html
