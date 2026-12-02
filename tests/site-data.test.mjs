@@ -133,3 +133,16 @@ test('all site footers, language controls and sector SEO descriptions are locali
   assert.ok(app.includes("link[rel=\"canonical\"]"), 'canonical URL must follow the selected locale');
   assert.ok(app.includes('meta[property="og:url"]'), 'Open Graph URL must follow the selected locale');
 });
+
+
+test('internal section headings and inventory record count are localized in all 14 languages', async () => {
+  const pageKeys = {"integrations.html":["routesEyebrow","linkNetworkEyebrow","linkNetworkHeading","linkNetworkLead"],"portfolio.html":["portfolioEyebrow"],"structure.html":["structureEyebrow","sectorMapEyebrow","surfaceEyebrow"],"timeline.html":["timelineEyebrow","mnaEyebrow","ledgerExplanation"],"sectors/ai.html":["sectorAiEyebrow","sectorProvenanceEyebrow"],"sectors/cloud.html":["sectorCloudEyebrow","sectorProvenanceEyebrow"],"sectors/animation.html":["sectorAnimationEyebrow","sectorProvenanceEyebrow"],"sectors/work-platforms.html":["sectorWorkEyebrow","sectorProvenanceEyebrow"],"sectors/creator-business.html":["sectorCreatorEyebrow","sectorProvenanceEyebrow"],"sectors/candidate-portfolio.html":["sectorPortfolioEyebrow","sectorProvenanceEyebrow"],"sectors/open-ecosystem.html":["sectorOpenEyebrow","sectorProvenanceEyebrow"]};
+  const required = ["routesEyebrow","linkNetworkEyebrow","linkNetworkHeading","linkNetworkLead","portfolioEyebrow","records","structureEyebrow","sectorMapEyebrow","surfaceEyebrow","timelineEyebrow","mnaEyebrow","ledgerExplanation","sectorAiEyebrow","sectorCloudEyebrow","sectorAnimationEyebrow","sectorWorkEyebrow","sectorCreatorEyebrow","sectorPortfolioEyebrow","sectorOpenEyebrow","sectorProvenanceEyebrow"];
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  for (const [page,keys] of Object.entries(pageKeys)) {
+    const html = await readFile(new URL('../' + page, import.meta.url), 'utf8');
+    for (const key of keys) assert.ok(html.includes('data-i18n="' + key + '"'), page + ' missing ' + key);
+  }
+  for (const locale of locales) for (const key of required) assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
+  assert.ok(app.includes("t('records')"), 'inventory result count must use translated record label');
+});
