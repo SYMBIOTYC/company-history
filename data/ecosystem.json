@@ -1500,7 +1500,9 @@
       "notes": "Casino software repository; scope and regulatory classification review required",
       "evidence_url": "https://github.com/vladleopold/Casino",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-04-07T08:12:26Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1510,7 +1512,9 @@
       "notes": "Repository visible under vladleopold; ecosystem relevance and purpose not yet verified.",
       "evidence_url": "https://github.com/vladleopold/puck",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-04-25T11:03:24Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1520,7 +1524,9 @@
       "notes": "Repository visible under vladleopold; ecosystem relevance and purpose not yet verified.",
       "evidence_url": "https://github.com/vladleopold/casin-games-server",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-04-26T11:32:05Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1530,7 +1536,9 @@
       "notes": "Repository homepage points to Spine preview site; relationship to spine-link needs deduplication",
       "evidence_url": "https://github.com/vladleopold/spine",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-04-29T12:21:21Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1540,7 +1548,9 @@
       "notes": "Spine-Link online Spine preview and portfolio gallery; homepage spinepreview-vercel.vercel.app",
       "evidence_url": "https://github.com/vladleopold/spine-link",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-05-04T17:35:02Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1550,7 +1560,9 @@
       "notes": "Private outsource source files",
       "evidence_url": "https://github.com/vladleopold/SpineOutsource",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-05-13T18:58:53Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1560,7 +1572,9 @@
       "notes": "Private Python repo; Spine version tooling candidate",
       "evidence_url": "https://github.com/vladleopold/SpineVersion",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-05-14T15:19:21Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1570,7 +1584,9 @@
       "notes": "Private slot product candidate; scope review required",
       "evidence_url": "https://github.com/vladleopold/SlotSpot",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-05-18T01:41:27Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1580,7 +1596,9 @@
       "notes": "Private React/Vite starter-template README; not evidence of a functioning advertising product.",
       "evidence_url": "https://github.com/vladleopold/vlAds",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-05-19T11:19:21Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1590,7 +1608,9 @@
       "notes": "Multi-shop project candidate",
       "evidence_url": "https://github.com/vladleopold/multi-shop",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-05-19T22:49:06Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1600,7 +1620,9 @@
       "notes": "Repository visible under vladleopold; ecosystem relevance and purpose not yet verified.",
       "evidence_url": "https://github.com/vladleopold/vladleopold",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-05-23T02:07:59Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1610,7 +1632,9 @@
       "notes": "Private Blackjack project; scope review required",
       "evidence_url": "https://github.com/vladleopold/BlackJack",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-06-03T19:02:44Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1620,7 +1644,9 @@
       "notes": "Web application candidate",
       "evidence_url": "https://github.com/vladleopold/w-u2b2",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-06-20T15:32:35Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1630,7 +1656,9 @@
       "notes": "Private Plinko project; scope review required",
       "evidence_url": "https://github.com/vladleopold/plinko",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-02T18:28:04Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1640,7 +1668,9 @@
       "notes": "iOS application repository candidate",
       "evidence_url": "https://github.com/vladleopold/BlackJack_ios",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-05T13:54:58Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1650,7 +1680,9 @@
       "notes": "Public Cyborg project; homepage https://cyborg-plum.vercel.app",
       "evidence_url": "https://github.com/vladleopold/cyborg",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-15T19:55:11Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1660,7 +1692,9 @@
       "notes": "Game project candidate",
       "evidence_url": "https://github.com/vladleopold/jack",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-22T05:57:53Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1670,7 +1704,9 @@
       "notes": "Blackjack-related project candidate",
       "evidence_url": "https://github.com/vladleopold/blackjack_sony",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-22T06:38:41Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1680,7 +1716,9 @@
       "notes": "Android build API / CI dependency",
       "evidence_url": "https://github.com/vladleopold/android-builder-api",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-23T09:06:44Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1690,7 +1728,9 @@
       "notes": "Unity Linux CI/CD repository",
       "evidence_url": "https://github.com/vladleopold/ci-cd",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-23T09:14:43Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1700,7 +1740,9 @@
       "notes": "Public ZeyWin builds website",
       "evidence_url": "https://github.com/vladleopold/zey-win.github.io",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-23T09:15:16Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1710,7 +1752,9 @@
       "notes": "Aimator website candidate",
       "evidence_url": "https://github.com/vladleopold/aimator.github.io",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-23T13:09:19Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1720,7 +1764,9 @@
       "notes": "Agent project; upstream identity/relationship to SYMBIOTYC needs confirmation",
       "evidence_url": "https://github.com/vladleopold/hermes-agent",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-01T16:14:26Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1730,7 +1776,9 @@
       "notes": "Repository visible under vladleopold; ecosystem relevance and purpose not yet verified.",
       "evidence_url": "https://github.com/vladleopold/codex",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-03T05:37:08Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1740,7 +1788,9 @@
       "notes": "Repository visible under vladleopold; ecosystem relevance and purpose not yet verified.",
       "evidence_url": "https://github.com/vladleopold/codex-openrouter",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-20T07:31:54Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1750,7 +1800,9 @@
       "notes": "Public 2Spine test probe",
       "evidence_url": "https://github.com/vladleopold/2Spine_test_probe",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-29T15:21:18Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1760,7 +1812,9 @@
       "notes": "Private macOS drag-and-drop Spine project packager/converter; README reports v4.8.14 and MIT license.",
       "evidence_url": "https://github.com/vladleopold/2Spine",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-29T15:21:30Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1770,7 +1824,9 @@
       "notes": "Unity mobile advertising SDK; README documents multiple ad formats, AdMob fallback mediation and Android/iOS support.",
       "evidence_url": "https://github.com/vladleopold/ZeyWinAdsSDK-Unity",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-01T09:06:10Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1780,7 +1836,9 @@
       "notes": "Android package/source utility candidate",
       "evidence_url": "https://github.com/vladleopold/apk2source",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-09T17:43:09Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1790,7 +1848,9 @@
       "notes": "Spine source repository candidate",
       "evidence_url": "https://github.com/vladleopold/source_spine",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-09T19:20:38Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1800,7 +1860,9 @@
       "notes": "Game source repository candidate",
       "evidence_url": "https://github.com/vladleopold/game_source",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-09T19:20:41Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1810,7 +1872,9 @@
       "notes": "Spine portfolio",
       "evidence_url": "https://github.com/vladleopold/spinefolio",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-15T08:17:18Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1820,7 +1884,9 @@
       "notes": "Web application candidate; Vercel homepage configured",
       "evidence_url": "https://github.com/vladleopold/save2spine",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-15T09:57:44Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1830,7 +1896,9 @@
       "notes": "Spine skeleton conversion tool candidate",
       "evidence_url": "https://github.com/vladleopold/SpineSkeletonDataConverter",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-22T15:00:59Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1840,7 +1908,9 @@
       "notes": "Private local Docker backend and GUI; Python HTTP service on port 8080 invokes native Linux Spine converter.",
       "evidence_url": "https://github.com/vladleopold/3Spine-core",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-24T06:39:39Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1850,7 +1920,9 @@
       "notes": "Blender-to-Spine exporter candidate",
       "evidence_url": "https://github.com/vladleopold/Blender_to_Spine_2D_Mesh_Export_Addon",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-24T19:40:16Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1860,7 +1932,9 @@
       "notes": "Repository visible under vladleopold; ecosystem relevance and purpose not yet verified.",
       "evidence_url": "https://github.com/vladleopold/codex-zen-kilo-patch",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-29T19:02:33Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1870,7 +1944,9 @@
       "notes": "Private Spine library",
       "evidence_url": "https://github.com/vladleopold/spine-library",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-07T16:28:52Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1880,7 +1956,9 @@
       "notes": "Repository visible under vladleopold; ecosystem relevance and purpose not yet verified.",
       "evidence_url": "https://github.com/vladleopold/vladleopold.github.io",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-12T05:59:43Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1890,7 +1968,9 @@
       "notes": "Public frontend-only browser UI; PSD preview and requests to separate APIs; proprietary engine/backend excluded.",
       "evidence_url": "https://github.com/vladleopold/3Spine",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-12T06:59:49Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1900,7 +1980,9 @@
       "notes": "Private isolated QuickJS WASM runtime for Symbiotyc Browser",
       "evidence_url": "https://github.com/vladleopold/symbiotyc-js-runtime",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-18T15:07:51Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1910,7 +1992,9 @@
       "notes": "SA PSD runner candidate; relation to SpineAnimator/sa-psd-tool-runner to reconcile",
       "evidence_url": "https://github.com/vladleopold/sa-psd-runner",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-22T07:32:36Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1920,7 +2004,9 @@
       "notes": "Spine-Link computer-side integration candidate",
       "evidence_url": "https://github.com/vladleopold/spine-link-computer",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-24T14:19:41Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1930,7 +2016,9 @@
       "notes": "Repository visible under vladleopold; ecosystem relevance and purpose not yet verified.",
       "evidence_url": "https://github.com/vladleopold/book",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-25T20:50:11Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "ukraine-devs",
@@ -1940,7 +2028,9 @@
       "notes": "Grace Planner AI; web app, API bridge, browser extension and desktop relay documented in repository.",
       "evidence_url": "https://github.com/ukraine-devs/GracePlan",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-10-13T11:43:33Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "ukraine-devs",
@@ -1950,7 +2040,9 @@
       "notes": "Public Wiki repository exists; initial README-only tree observed; registry write was not used as canonical destination.",
       "evidence_url": "https://github.com/ukraine-devs/Wiki",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T11:57:10Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1984,7 +2076,9 @@
       "notes": "Human-facing curated list; README is generated from awesome-selfhosted-data; CC-BY-SA-3.0 catalog data.",
       "evidence_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "lifecycle_status": "DEVELOPMENT",
-      "last_verified_utc": "2026-11-28"
+      "last_verified_utc": "2026-11-28",
+      "created_at_utc": "2015-06-01T02:33:17Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "awesome-selfhosted",
@@ -1994,7 +2088,9 @@
       "notes": "Machine-readable YAML source for catalog synchronization; imported read-only at pinned commit 11bb4605f128bdf6f759bdbcb4eebb1876349f14.",
       "evidence_url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
       "lifecycle_status": "DEVELOPMENT",
-      "last_verified_utc": "2026-11-28"
+      "last_verified_utc": "2026-11-28",
+      "created_at_utc": "2021-06-27T15:06:22Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -2195,6 +2291,6 @@
     "mna_policy": "No completed legal merger, acquisition, equity transfer or IP transfer is asserted without primary documentary evidence. No partnership agreement is asserted from a repository link or technical integration.",
     "owner_policy": "GitHub repository owner, strategic governance owner, operator and legal/IP owner remain separate fields.",
     "status_policy": "Repository existence, source code, CI, configured deployment, live health and end-to-end production acceptance are distinct evidence levels.",
-    "repository_date_policy": "created_at_utc is sourced from GitHub repository metadata and means repository creation only; it is not a company founding, product launch, acquisition or production date. metadata_verified_utc records the audit date."
+    "repository_date_policy": "created_at_utc is sourced from GitHub repository metadata and means repository creation only; it is not a company founding, product launch, acquisition or production date. metadata_verified_utc records the audit date. All 85 repository records were checked on 2026-12-02."
   }
 }
