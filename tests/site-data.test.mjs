@@ -54,11 +54,11 @@ test('all 85 repository records have audited GitHub creation dates', () => {
 });
 
 test('all five site surfaces exist, use the shared locale selector and correct themes', async () => {
-  for (const [file, theme] of [['index.html','dark-page'],['structure.html','light-page'],['timeline.html','light-page'],['integrations.html','light-page'],['portfolio.html','light-page']]) {
+  for (const [file, theme] of [['index.html','dark-page'],['structure.html','light-page'],['timeline.html','light-page'],['integrations.html','light-page'],['portfolio.html','light-page'],['sectors/ai.html','light-page'],['sectors/cloud.html','light-page'],['sectors/animation.html','light-page'],['sectors/work-platforms.html','light-page'],['sectors/creator-business.html','light-page'],['sectors/candidate-portfolio.html','light-page'],['sectors/open-ecosystem.html','light-page']]) {
     const html = await readFile(new URL('../' + file, import.meta.url), 'utf8');
     assert.ok(html.includes('data-lang-select'), file + ' missing language selector');
     assert.ok(html.includes(theme), file + ' has wrong theme');
-    assert.ok(html.includes('assets/site.js'), file + ' missing app bundle');
+    assert.ok(html.includes('assets/site.js'), file + ' missing app bundle');\n    if (file.startsWith('sectors/')) { assert.ok(html.includes('data-base="../"')); assert.ok(html.includes('id="sectorDetail"')); }
   }
   const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
   assert.ok(home.includes('id="groupGraph"'));
@@ -67,4 +67,20 @@ test('all five site surfaces exist, use the shared locale selector and correct t
 
 test('browser application JavaScript parses successfully', () => {
   execFileSync(process.execPath, ['--check', new URL('../assets/site.js', import.meta.url).pathname]);
+});
+
+test('all locale dictionaries cover shared navigation and sector landing copy', () => {
+  const required = ['home','map','timeline','integration','portfolio','docs','menu','heroTitle','mapTitle','timelineTitle','mnaTitle','routesTitle','portfolioTitle','capabilities','stack','candidateTitle','candidateDesc'];
+  for (const locale of locales) {
+    for (const key of required) assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
+  }
+});
+
+test('each sector has a dedicated landing page and route metadata', () => {
+  assert.equal(map.sectors.length, 7);
+  for (const sector of map.sectors) {
+    assert.ok(sector.page);
+    assert.ok(Array.isArray(sector.route_ids));
+    assert.ok(Array.isArray(sector.seo_keywords));
+  }
 });
