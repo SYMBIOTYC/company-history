@@ -229,3 +229,25 @@ test('inventory owner scope and evidence labels are localized for all supported 
   assert.ok(app.includes('inventoryOwnerLabel(x.owner)'), 'inventory owner scope must be localized');
   assert.ok(app.includes('inventoryEvidenceLabel(x.evidence)'), 'evidence and visibility labels must be localized');
 });
+
+
+test('capability lists for all seven sectors are localized in all 14 languages', () => {
+  const sectorKeys = {"ai":["capAiAgents","capAiRouting","capAiIdeCli","capAiToolSkill","capAiAdapters"],"cloud":["capCloudIdentity","capCloudRegistry","capCloudScheduling","capCloudGateway","capCloudProvenance","capCloudAudit"],"animation":["capAnimationIngestion","capAnimationPipeline","capAnimationVisual","capAnimationAuthoring","capAnimationPreview"],"ukraine":["capWorkPlanning","capWorkBrowser","capWorkRelay","capWorkWorkflow","capWorkGuarantee"],"creator":["capCreatorServices","capCreatorBusiness"],"portfolio":["capPortfolioSpine","capPortfolioAds","capPortfolioRuntime","capPortfolioOther"],"external":["capExternalDiscovery","capExternalSearch","capExternalInference"]};
+  for (const locale of locales) {
+    for (const [sectorId,keys] of Object.entries(sectorKeys)) {
+      const sector = map.sectors.find(item => item.id === sectorId);
+      assert.ok(sector, 'missing sector ' + sectorId);
+      assert.equal(sector.capabilities.length, keys.length, sectorId + ' capability list length changed');
+      for (const key of keys) assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
+    }
+  }
+});
+test('sector cards and detail pages use localized capability and route metadata', async () => {
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  assert.ok(app.includes('capabilityText(s,x,i)'), 'sector capability text must be localized');
+  assert.ok(app.includes("t('stack')"), 'technology stack heading must be localized');
+  assert.ok(app.includes("routeText(r,'evidence_status')"), 'sector route status must be localized');
+  assert.ok(app.includes("routeText(r,'label')"), 'sector route label must be localized');
+  assert.ok(app.includes("routeText(r,'effect')"), 'sector route effect must be localized');
+  assert.ok(app.includes("t(routeKindKeys[r.kind])"), 'sector route class must be localized');
+});
