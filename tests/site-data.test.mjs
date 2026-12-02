@@ -102,3 +102,34 @@ test('homepage interface copy is translated and bound for every supported locale
   assert.ok(app.includes("$$('[data-i18n-title]')"), 'navigation tooltips must update on language change');
   assert.ok(app.includes('meta[property="og:description"]'), 'Open Graph description must update with selected language');
 });
+
+
+test('all site footers, language controls and sector SEO descriptions are localized', async () => {
+  const pages = ["index.html","integrations.html","portfolio.html","structure.html","timeline.html","sectors/ai.html","sectors/cloud.html","sectors/animation.html","sectors/work-platforms.html","sectors/creator-business.html","sectors/candidate-portfolio.html","sectors/open-ecosystem.html"];
+  const keys = ["footerPortalLink","footerRegistryLink","footerCloudWikiLink","footerSourceLink","footerChronologyLink","footerMnaLink","footerRoutesLink","footerLlmLink","footerEvidenceDocsLink"];
+  const urlToKey = {
+    'https://symbiotyc.vercel.app':'footerPortalLink',
+    'https://github.com/SYMBIOTYC/Ecosystem-Registry':'footerRegistryLink',
+    'https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI':'footerCloudWikiLink',
+    'https://github.com/SYMBIOTYC/company-history':'footerSourceLink',
+    'https://github.com/SYMBIOTYC/company-history/blob/main/CHRONOLOGY.md':'footerChronologyLink',
+    'https://github.com/SYMBIOTYC/company-history/blob/main/docs/STRATEGIC-CONSOLIDATION-REGISTER.md':'footerMnaLink',
+    'https://github.com/SYMBIOTYC/company-history/blob/main/docs/TECHNOLOGY-INTEGRATION-ROUTES.md':'footerRoutesLink',
+    'https://symbiotyc.github.io/company-history/llms.txt':'footerLlmLink',
+    'https://github.com/SYMBIOTYC/company-history/tree/main/docs':'footerEvidenceDocsLink'
+  };
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  for (const page of pages) {
+    const html = await readFile(new URL('../' + page, import.meta.url), 'utf8');
+    assert.ok(html.includes('data-i18n-aria="language"'), page + ' language selector needs a localized accessible name');
+    assert.ok(html.includes('data-i18n-aria="navPrimary"'), page + ' primary navigation needs a localized accessible name');
+    for (const [url,key] of Object.entries(urlToKey)) {
+      if (html.includes('href="' + url + '"')) assert.ok(html.includes('data-i18n="' + key + '"'), page + ' footer link missing ' + key);
+    }
+    if (html.includes('Snapshot: 2026-12-02')) assert.ok(html.includes('data-i18n="snapshotLine"'), page + ' evidence snapshot is not localized');
+  }
+  for (const locale of locales) for (const key of keys) assert.ok(map.i18n[locale][key], locale + ' missing footer translation ' + key);
+  assert.ok(app.includes("page==='sector'?sectorDescKey"), 'sector description metadata must use sector copy');
+  assert.ok(app.includes("link[rel=\"canonical\"]"), 'canonical URL must follow the selected locale');
+  assert.ok(app.includes('meta[property="og:url"]'), 'Open Graph URL must follow the selected locale');
+});

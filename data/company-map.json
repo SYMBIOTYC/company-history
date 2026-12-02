@@ -205,7 +205,16 @@
       "navOpen": "Open navigation",
       "navClose": "Close navigation",
       "navToggle": "Toggle navigation",
-      "navPrimary": "Primary navigation"
+      "navPrimary": "Primary navigation",
+      "footerPortalLink": "SYMBIOTYC portal ↗",
+      "footerRegistryLink": "Ecosystem Registry ↗",
+      "footerCloudWikiLink": "Cloud Wiki ↗",
+      "footerSourceLink": "Source repository ↗",
+      "footerChronologyLink": "Full chronology ↗",
+      "footerMnaLink": "M&A register ↗",
+      "footerRoutesLink": "Integration routes ↗",
+      "footerLlmLink": "AI / LLM guide ↗",
+      "footerEvidenceDocsLink": "Evidence docs ↗"
     },
     "uk": {
       "home": "Головна",
@@ -339,7 +348,16 @@
       "navOpen": "Відкрити навігацію",
       "navClose": "Закрити навігацію",
       "navToggle": "Перемкнути навігацію",
-      "navPrimary": "Основна навігація"
+      "navPrimary": "Основна навігація",
+      "footerPortalLink": "Портал SYMBIOTYC ↗",
+      "footerRegistryLink": "Реєстр екосистеми ↗",
+      "footerCloudWikiLink": "База знань Cloud ↗",
+      "footerSourceLink": "Вихідний репозиторій ↗",
+      "footerChronologyLink": "Повна хронологія ↗",
+      "footerMnaLink": "Реєстр M&A ↗",
+      "footerRoutesLink": "Маршрути інтеграції ↗",
+      "footerLlmLink": "Посібник AI / LLM ↗",
+      "footerEvidenceDocsLink": "Документи з підтвердженнями ↗"
     },
     "ru": {
       "home": "Главная",
@@ -473,7 +491,16 @@
       "navOpen": "Открыть навигацию",
       "navClose": "Закрыть навигацию",
       "navToggle": "Переключить навигацию",
-      "navPrimary": "Основная навигация"
+      "navPrimary": "Основная навигация",
+      "footerPortalLink": "Портал SYMBIOTYC ↗",
+      "footerRegistryLink": "Реестр экосистемы ↗",
+      "footerCloudWikiLink": "База знаний Cloud ↗",
+      "footerSourceLink": "Исходный репозиторий ↗",
+      "footerChronologyLink": "Полная хронология ↗",
+      "footerMnaLink": "Реестр M&A ↗",
+      "footerRoutesLink": "Маршруты интеграции ↗",
+      "footerLlmLink": "Руководство AI / LLM ↗",
+      "footerEvidenceDocsLink": "Документы с подтверждениями ↗"
     },
     "fr": {
       "home": "Accueil",
@@ -607,7 +634,16 @@
       "navOpen": "Ouvrir la navigation",
       "navClose": "Fermer la navigation",
       "navToggle": "Basculer la navigation",
-      "navPrimary": "Navigation principale"
+      "navPrimary": "Navigation principale",
+      "footerPortalLink": "Portail SYMBIOTYC ↗",
+      "footerRegistryLink": "Registre de l’écosystème ↗",
+      "footerCloudWikiLink": "Wiki Cloud ↗",
+      "footerSourceLink": "Dépôt source ↗",
+      "footerChronologyLink": "Chronologie complète ↗",
+      "footerMnaLink": "Registre M&A ↗",
+      "footerRoutesLink": "Parcours d’intégration ↗",
+      "footerLlmLink": "Guide IA / LLM ↗",
+      "footerEvidenceDocsLink": "Documents de preuve ↗"
     },
     "it": {
       "home": "Home",
@@ -741,7 +777,16 @@
       "navOpen": "Apri navigazione",
       "navClose": "Chiudi navigazione",
       "navToggle": "Attiva/disattiva navigazione",
-      "navPrimary": "Navigazione principale"
+      "navPrimary": "Navigazione principale",
+      "footerPortalLink": "Portale SYMBIOTYC ↗",
+      "footerRegistryLink": "Registro dell’ecosistema ↗",
+      "footerCloudWikiLink": "Wiki Cloud ↗",
+      "footerSourceLink": "Repository sorgente ↗",
+      "footerChronologyLink": "Cronologia completa ↗",
+      "footerMnaLink": "Registro M&A ↗",
+      "footerRoutesLink": "Percorsi di integrazione ↗",
+      "footerLlmLink": "Guida IA / LLM ↗",
+      "footerEvidenceDocsLink": "Documenti di prova ↗"
     },
     "es": {
       "home": "Inicio",
@@ -875,7 +920,16 @@
       "navOpen": "Abrir navegación",
       "navClose": "Cerrar navegación",
       "navToggle": "Alternar navegación",
-      "navPrimary": "Navegación principal"
+      "navPrimary": "Navegación principal",
+      "footerPortalLink": "Portal SYMBIOTYC ↗",
+      "footerRegistryLink": "Registro del ecosistema ↗",
+      "footerCloudWikiLink": "Wiki de Cloud ↗",
+      "footerSourceLink": "Repositorio de código ↗",
+      "footerChronologyLink": "Cronología completa ↗",
+      "footerMnaLink": "Registro de M&A ↗",
+      "footerRoutesLink": "Rutas de integración ↗",
+      "footerLlmLink": "Guía de IA / LLM ↗",
+      "footerEvidenceDocsLink": "Documentos de evidencia ↗"
     },
     "zh": {
       "home": "首页",
@@ -1009,7 +1063,16 @@
       "navOpen": "打开导航",
       "navClose": "关闭导航",
       "navToggle": "切换导航",
-      "navPrimary": "主导航"
+      "navPrimary": "主导航",
+      "footerPortalLink": "SYMBIOTYC 门户 ↗",
+      "footerRegistryLink": "生态系统登记册 ↗",
+      "footerCloudWikiLink": "Cloud 知识库 ↗",
+      "footerSourceLink": "源代码仓库 ↗",
+      "footerChronologyLink": "完整时间线 ↗",
+      "footerMnaLink": "并购登记册 ↗",
+      "footerRoutesLink": "集成路线 ↗",
+      "footerLlmLink": "AI / LLM 指南 ↗",
+      "footerEvidenceDocsLink": "证据文档 ↗"
     },
     "ko": {
       "home": "홈",
@@ -1143,7 +1206,16 @@
       "navOpen": "탐색 열기",
       "navClose": "탐색 닫기",
       "navToggle": "탐색 전환",
-      "navPrimary": "주요 탐색"
+      "navPrimary": "주요 탐색",
+      "footerPortalLink": "SYMBIOTYC 포털 ↗",
+      "footerRegistryLink": "생태계 레지스트리 ↗",
+      "footerCloudWikiLink": "Cloud 위키 ↗",
+      "footerSourceLink": "소스 저장소 ↗",
+      "footerChronologyLink": "전체 연혁 ↗",
+      "footerMnaLink": "M&A 등록부 ↗",
+      "footerRoutesLink": "통합 경로 ↗",
+      "footerLlmLink": "AI / LLM 가이드 ↗",
+      "footerEvidenceDocsLink": "근거 문서 ↗"
     },
     "ja": {
       "home": "ホーム",
@@ -1277,7 +1349,16 @@
       "navOpen": "ナビゲーションを開く",
       "navClose": "ナビゲーションを閉じる",
       "navToggle": "ナビゲーションを切り替える",
-      "navPrimary": "メインナビゲーション"
+      "navPrimary": "メインナビゲーション",
+      "footerPortalLink": "SYMBIOTYC ポータル ↗",
+      "footerRegistryLink": "エコシステム登録簿 ↗",
+      "footerCloudWikiLink": "Cloud Wiki ↗",
+      "footerSourceLink": "ソースリポジトリ ↗",
+      "footerChronologyLink": "全履歴 ↗",
+      "footerMnaLink": "M&A 台帳 ↗",
+      "footerRoutesLink": "統合ルート ↗",
+      "footerLlmLink": "AI / LLM ガイド ↗",
+      "footerEvidenceDocsLink": "根拠資料 ↗"
     },
     "nl": {
       "home": "Home",
@@ -1411,7 +1492,16 @@
       "navOpen": "Navigatie openen",
       "navClose": "Navigatie sluiten",
       "navToggle": "Navigatie wisselen",
-      "navPrimary": "Hoofdnavigatie"
+      "navPrimary": "Hoofdnavigatie",
+      "footerPortalLink": "SYMBIOTYC-portaal ↗",
+      "footerRegistryLink": "Ecosysteemregister ↗",
+      "footerCloudWikiLink": "Cloud Wiki ↗",
+      "footerSourceLink": "Bronrepository ↗",
+      "footerChronologyLink": "Volledige chronologie ↗",
+      "footerMnaLink": "M&A-register ↗",
+      "footerRoutesLink": "Integratieroutes ↗",
+      "footerLlmLink": "AI / LLM-gids ↗",
+      "footerEvidenceDocsLink": "Bewijsdocumenten ↗"
     },
     "pl": {
       "home": "Strona główna",
@@ -1545,7 +1635,16 @@
       "navOpen": "Otwórz nawigację",
       "navClose": "Zamknij nawigację",
       "navToggle": "Przełącz nawigację",
-      "navPrimary": "Nawigacja główna"
+      "navPrimary": "Nawigacja główna",
+      "footerPortalLink": "Portal SYMBIOTYC ↗",
+      "footerRegistryLink": "Rejestr ekosystemu ↗",
+      "footerCloudWikiLink": "Wiki Cloud ↗",
+      "footerSourceLink": "Repozytorium źródłowe ↗",
+      "footerChronologyLink": "Pełna chronologia ↗",
+      "footerMnaLink": "Rejestr M&A ↗",
+      "footerRoutesLink": "Trasy integracji ↗",
+      "footerLlmLink": "Przewodnik AI / LLM ↗",
+      "footerEvidenceDocsLink": "Dokumenty dowodowe ↗"
     },
     "en-AU": {
       "home": "Home",
@@ -1679,7 +1778,16 @@
       "navOpen": "Open navigation",
       "navClose": "Close navigation",
       "navToggle": "Toggle navigation",
-      "navPrimary": "Primary navigation"
+      "navPrimary": "Primary navigation",
+      "footerPortalLink": "SYMBIOTYC portal ↗",
+      "footerRegistryLink": "Ecosystem Registry ↗",
+      "footerCloudWikiLink": "Cloud Wiki ↗",
+      "footerSourceLink": "Source repository ↗",
+      "footerChronologyLink": "Full chronology ↗",
+      "footerMnaLink": "M&A register ↗",
+      "footerRoutesLink": "Integration routes ↗",
+      "footerLlmLink": "AI / LLM guide ↗",
+      "footerEvidenceDocsLink": "Evidence docs ↗"
     },
     "vi": {
       "home": "Trang chủ",
@@ -1813,7 +1921,16 @@
       "navOpen": "Mở điều hướng",
       "navClose": "Đóng điều hướng",
       "navToggle": "Chuyển đổi điều hướng",
-      "navPrimary": "Điều hướng chính"
+      "navPrimary": "Điều hướng chính",
+      "footerPortalLink": "Cổng SYMBIOTYC ↗",
+      "footerRegistryLink": "Sổ đăng ký hệ sinh thái ↗",
+      "footerCloudWikiLink": "Wiki Cloud ↗",
+      "footerSourceLink": "Kho mã nguồn ↗",
+      "footerChronologyLink": "Toàn bộ dòng thời gian ↗",
+      "footerMnaLink": "Sổ đăng ký M&A ↗",
+      "footerRoutesLink": "Tuyến tích hợp ↗",
+      "footerLlmLink": "Hướng dẫn AI / LLM ↗",
+      "footerEvidenceDocsLink": "Tài liệu bằng chứng ↗"
     },
     "de": {
       "home": "Startseite",
@@ -1947,7 +2064,16 @@
       "navOpen": "Navigation öffnen",
       "navClose": "Navigation schließen",
       "navToggle": "Navigation umschalten",
-      "navPrimary": "Hauptnavigation"
+      "navPrimary": "Hauptnavigation",
+      "footerPortalLink": "SYMBIOTYC-Portal ↗",
+      "footerRegistryLink": "Ökosystem-Register ↗",
+      "footerCloudWikiLink": "Cloud-Wiki ↗",
+      "footerSourceLink": "Quellrepository ↗",
+      "footerChronologyLink": "Vollständige Chronologie ↗",
+      "footerMnaLink": "M&A-Register ↗",
+      "footerRoutesLink": "Integrationspfade ↗",
+      "footerLlmLink": "AI-/LLM-Leitfaden ↗",
+      "footerEvidenceDocsLink": "Belegdokumente ↗"
     }
   },
   "logos": {
