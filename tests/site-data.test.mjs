@@ -99,5 +99,6 @@ test('homepage interface copy is translated and bound for every supported locale
     for (const key of required) assert.ok(map.i18n[locale][key], locale + ' missing homepage translation ' + key);
   }
   assert.ok(app.includes("$$('[data-i18n-aria]')"), 'accessible labels must update on language change');
+  assert.ok(app.includes("$$('[data-i18n-title]')"), 'navigation tooltips must update on language change');
   assert.ok(app.includes('meta[property="og:description"]'), 'Open Graph description must update with selected language');
 });
