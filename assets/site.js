@@ -1,6 +1,6 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 let MAP,REG,LANG='en';
-const getLang=()=>{const p=new URLSearchParams(location.search).get('lang');const saved=localStorage.getItem('sym-locale');return [p,saved].find(x=>x&&Object.hasOwn(MAP.i18n,x))||'en'};
+const getLang=()=>{const p=new URLSearchParams(location.search).get('lang');const saved=localStorage.getItem('sym-locale');return [p,saved].find(x=>x&&Object.hasOwn(MAP.i18n,x))||'ru'};
 const t=k=>(MAP.i18n[LANG]||MAP.i18n.en)[k]??MAP.i18n.en[k]??k;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,label)=>url?'<a class="source-link" target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label||t('viewSource'))+' ↗</a>':'';
