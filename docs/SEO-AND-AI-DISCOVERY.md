@@ -4,12 +4,12 @@
 **Main portal:** https://symbiotyc.vercel.app/
 
 ## Discovery surfaces
-- `sitemap.xml` — all five site pages across 14 locale query URLs with hreflang alternates.
+- `sitemap.xml` — all 12 site pages (five global surfaces and seven sector landing pages) across 14 locale query URLs with hreflang alternates.
 - `robots.txt` — crawl policy and sitemap reference.
 - `llms.txt` — concise AI-agent orientation and canonical sources.
 - `data/company-map.json` — structured graph, sector descriptions, milestones, transaction status, routes, links and locale dictionaries.
 - `data/ecosystem.json` — complete 72-asset / 85-repository snapshot and GitHub repository-origin dates.
-- JSON-LD — Organization, CollectionPage and Article metadata.
+- JSON-LD — Organization, CollectionPage and Article metadata, including dedicated sector pages.
 - Internal links — main portal, product sites, engineering Wikis, API documentation, registry and source repositories.
 
 ## Language support
@@ -23,3 +23,12 @@ The site localizes navigation, interface labels, core sector summaries, page hea
 - Link to original source repositories and documentation.
 - Do not keyword-stuff or fabricate backlinks.
 - Sitemap and structured data improve machine discovery but do not guarantee indexing or ranking.
+
+## Sector-specific discovery URLs
+- AI and developer automation: https://symbiotyc.github.io/company-history/sectors/ai.html
+- Cloud and compute federation: https://symbiotyc.github.io/company-history/sectors/cloud.html
+- Animation and digital production: https://symbiotyc.github.io/company-history/sectors/animation.html
+- Work and guarantee platforms: https://symbiotyc.github.io/company-history/sectors/work-platforms.html
+- Creator and business: https://symbiotyc.github.io/company-history/sectors/creator-business.html
+- Personal-owner candidate portfolio: https://symbiotyc.github.io/company-history/sectors/candidate-portfolio.html
+- External open-source ecosystem: https://symbiotyc.github.io/company-history/sectors/open-ecosystem.html
