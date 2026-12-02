@@ -1092,7 +1092,9 @@
       "notes": "backend adapter candidate; README placeholder only",
       "evidence_url": "https://github.com/SpineAnimator/back-cloudflare",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-04T06:13:04Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1102,7 +1104,9 @@
       "notes": "backend adapter candidate; README placeholder only",
       "evidence_url": "https://github.com/SpineAnimator/back-deno",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-04T06:13:47Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1112,7 +1116,9 @@
       "notes": "backend adapter candidate; README placeholder only",
       "evidence_url": "https://github.com/SpineAnimator/back-supabase",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-04T06:14:11Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1122,7 +1128,9 @@
       "notes": "backend adapter candidate; README placeholder only",
       "evidence_url": "https://github.com/SpineAnimator/back-fly",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-04T06:34:29Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1132,7 +1140,9 @@
       "notes": "SA core; private implementation; PSD/PSB pipeline described in SA-Wiki",
       "evidence_url": "https://github.com/SpineAnimator/spine-animator-private",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-07-23T13:21:03Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1142,7 +1152,9 @@
       "notes": "Repository exists; SA-Wiki says default branch tree was empty at last inspection",
       "evidence_url": "https://github.com/SpineAnimator/CYBORG",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-04T05:56:36Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1152,7 +1164,9 @@
       "notes": "Browser-local resize utility and native messaging bridge",
       "evidence_url": "https://github.com/SpineAnimator/Spine-Resize",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-10-08T14:56:13Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1162,7 +1176,9 @@
       "notes": "Private generation archive and share-key metadata",
       "evidence_url": "https://github.com/SpineAnimator/spine-atelier-library",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-07T16:19:18Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1172,7 +1188,9 @@
       "notes": "Private immutable animation-generation and visual-verification history",
       "evidence_url": "https://github.com/SpineAnimator/spine-animation-library",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-07T22:48:30Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1182,7 +1200,9 @@
       "notes": "Frontend source; includes browser Mask Tool per SA-Wiki",
       "evidence_url": "https://github.com/SpineAnimator/spine-web-source",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-12T02:14:55Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1192,7 +1212,9 @@
       "notes": "GitHub Pages publication target; README matches spine-web-source README blob",
       "evidence_url": "https://github.com/SpineAnimator/SpineAnimator.github.io",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-12T02:21:45Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1202,7 +1224,9 @@
       "notes": "Ephemeral GitHub-hosted Ubuntu CI runner; not persistent compute",
       "evidence_url": "https://github.com/SpineAnimator/sa-public-runner",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-21T21:49:19Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1212,7 +1236,9 @@
       "notes": "Public CI/CD wrapper for private 3Spine-core upstream",
       "evidence_url": "https://github.com/SpineAnimator/Spine-Link-project-export",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-21T22:12:59Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1222,7 +1248,9 @@
       "notes": "Public CI/CD wrapper for private 3Spine-core upstream",
       "evidence_url": "https://github.com/SpineAnimator/Native-360-Editor",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-21T22:14:14Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1232,7 +1260,9 @@
       "notes": "Public CI/CD wrapper for private 3Spine-core upstream",
       "evidence_url": "https://github.com/SpineAnimator/2Spine-visual-audit",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-21T22:15:12Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1242,7 +1272,9 @@
       "notes": "Deprecated historical JSX archive; do not run",
       "evidence_url": "https://github.com/SpineAnimator/spine-scripts",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-21T22:48:51Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1252,7 +1284,9 @@
       "notes": "Reusable GitHub-hosted workflow for PSD/PSB and Spine validation",
       "evidence_url": "https://github.com/SpineAnimator/sa-psd-tool-runner",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-22T07:44:58Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SpineAnimator",
@@ -1262,7 +1296,9 @@
       "notes": "Technical encyclopedia and engineering evidence index",
       "evidence_url": "https://github.com/SpineAnimator/SA-wiki",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-26T15:49:29Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1272,7 +1308,9 @@
       "notes": "CY/Cyborg model repository",
       "evidence_url": "https://github.com/SYMBIOTYC/CY-cyborg_model",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-04T06:27:15Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1282,7 +1320,9 @@
       "notes": "Maintained VS Code extension fork branded CY; bundles Codex binary and local adapter to CY/Kilo gateway.",
       "evidence_url": "https://github.com/SYMBIOTYC/CYIDE",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-16T14:08:27Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1292,7 +1332,9 @@
       "notes": "Rust coding-agent CLI; README identifies v0.3.4, supported macOS/Linux/Windows builds and CY API endpoint.",
       "evidence_url": "https://github.com/SYMBIOTYC/cy-cli",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-20T08:53:11Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1302,7 +1344,9 @@
       "notes": "CY-CLI binary releases repository; README documents cross-platform install scripts and macOS DMG. Distinct from cy-cli source repository.",
       "evidence_url": "https://github.com/SYMBIOTYC/CY_CLI",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-20T16:03:09Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1312,7 +1356,9 @@
       "notes": "Cloudflare Worker API source with Wrangler config; endpoint referenced by CY CLI, live health not verified.",
       "evidence_url": "https://github.com/SYMBIOTYC/cy-api-worker",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-08-30T02:30:16Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1322,7 +1368,9 @@
       "notes": "Rust WebSocket dependency fork or mirror; ownership/purpose needs review",
       "evidence_url": "https://github.com/SYMBIOTYC/tokio-tungstenite",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-06T18:41:41Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1332,7 +1380,9 @@
       "notes": "Rust WebSocket dependency fork or mirror; ownership/purpose needs review",
       "evidence_url": "https://github.com/SYMBIOTYC/tungstenite-rs",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-06T18:41:52Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1342,7 +1392,9 @@
       "notes": "Terminal UI dependency fork or mirror; ownership/purpose needs review",
       "evidence_url": "https://github.com/SYMBIOTYC/crossterm",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-09-06T18:51:57Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1352,7 +1404,9 @@
       "notes": "Private cloud control-plane implementation",
       "evidence_url": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-26T19:13:42Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1362,7 +1416,9 @@
       "notes": "Public cloud website/interface repository",
       "evidence_url": "https://github.com/SYMBIOTYC/CLOUD",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T10:31:59Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1372,7 +1428,9 @@
       "notes": "Cloud compute project / Linux CI workstream",
       "evidence_url": "https://github.com/SYMBIOTYC/CLOUD-COMPUTE",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T10:47:30Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1382,7 +1440,9 @@
       "notes": "Cloud CPU worker project / Linux CI workstream",
       "evidence_url": "https://github.com/SYMBIOTYC/CLOUD-CPU",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T10:53:55Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1392,7 +1452,9 @@
       "notes": "Cloud VPS project / Linux CI workstream",
       "evidence_url": "https://github.com/SYMBIOTYC/CLOUD-VPS",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T10:55:11Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1402,7 +1464,9 @@
       "notes": "Cloud architecture and operations knowledge base",
       "evidence_url": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T11:09:08Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1412,7 +1476,9 @@
       "notes": "Worker Registry API and acceptance contract",
       "evidence_url": "https://github.com/SYMBIOTYC/Worker-Registry",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T11:43:34Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1422,7 +1488,9 @@
       "notes": "Canonical ecosystem inventory repository; this registry",
       "evidence_url": "https://github.com/SYMBIOTYC/Ecosystem-Registry",
       "lifecycle_status": "UNVERIFIED",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T12:32:17Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "vladleopold",
@@ -1892,7 +1960,9 @@
       "notes": "Public plugin hub; v1 event contract and read-only CI active; manual read-only private-backend preflight awaits GitHub App/Environment setup; dispatcher pending.",
       "evidence_url": "https://github.com/SYMBIOTYC/PLUGINS",
       "lifecycle_status": "DEVELOPMENT",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T19:34:20Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "SYMBIOTYC",
@@ -1902,7 +1972,9 @@
       "notes": "Private plugin backend; 10 plugin snapshots present (9 complete, one partial pending original spine-text-animator icon); production Worker source preserved separately.",
       "evidence_url": "https://github.com/SYMBIOTYC/SYMBIOTYC-PLUGINS",
       "lifecycle_status": "DEVELOPMENT",
-      "last_verified_utc": "2026-11-27"
+      "last_verified_utc": "2026-11-27",
+      "created_at_utc": "2026-11-27T19:30:46Z",
+      "metadata_verified_utc": "2026-12-02"
     },
     {
       "owner": "awesome-selfhosted",
@@ -1932,7 +2004,9 @@
       "notes": "Compute Control Plane source; GROUP Worker and D1 deployment are documented, while scheduler, dispatcher, Worker agent and production dispatch remain disabled pending acceptance gates.",
       "evidence_url": "https://github.com/SYMBIOTYC/GROUP",
       "lifecycle_status": "DEVELOPMENT",
-      "last_verified_utc": "2026-12-02"
+      "last_verified_utc": "2026-12-02",
+      "created_at_utc": "2026-11-27T20:42:23Z",
+      "metadata_verified_utc": "2026-12-02"
     }
   ],
   "events": [
@@ -2120,6 +2194,7 @@
     "date_policy": "Dates labelled repository-origin come from GitHub repository created_at metadata. Commit dates come from Git commit metadata. Neither is treated as company founding, product launch, acquisition or merger date.",
     "mna_policy": "No completed legal merger, acquisition, equity transfer or IP transfer is asserted without primary documentary evidence. No partnership agreement is asserted from a repository link or technical integration.",
     "owner_policy": "GitHub repository owner, strategic governance owner, operator and legal/IP owner remain separate fields.",
-    "status_policy": "Repository existence, source code, CI, configured deployment, live health and end-to-end production acceptance are distinct evidence levels."
+    "status_policy": "Repository existence, source code, CI, configured deployment, live health and end-to-end production acceptance are distinct evidence levels.",
+    "repository_date_policy": "created_at_utc is sourced from GitHub repository metadata and means repository creation only; it is not a company founding, product launch, acquisition or production date. metadata_verified_utc records the audit date."
   }
 }
