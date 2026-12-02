@@ -190,7 +190,8 @@ test('technology route renderer uses translated metadata and preserves endpoint 
   assert.ok(app.includes("routeText(r,'label')"), 'route label must be localized');
   assert.ok(app.includes("routeText(r,'evidence_status')"), 'evidence status must be localized');
   assert.ok(app.includes("routeText(r,'effect')"), 'route effect must be localized');
-  assert.ok(app.includes('t(kindKeys[r.kind])'), 'route evidence class must be localized');
+  assert.ok(app.includes('const routeKindKeys='), 'route kind lookup must be declared in the runtime');
+  assert.ok(app.includes('t(routeKindKeys[r.kind])'), 'route evidence class must use the runtime mapping');
 });
 
 
