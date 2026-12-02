@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://symbiotyc.github.io/company-history/sitemap.xml
