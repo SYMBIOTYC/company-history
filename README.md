@@ -9,6 +9,7 @@ Multilingual corporate-history, sector map, service-route and evidence register 
 - Timeline and strategic consolidation / M&A ledger: https://symbiotyc.github.io/company-history/timeline.html
 - Technology and service integration routes: https://symbiotyc.github.io/company-history/integrations.html
 - Searchable asset and repository portfolio: https://symbiotyc.github.io/company-history/portfolio.html
+- Seven sector landing pages: `sectors/ai.html`, `cloud.html`, `animation.html`, `work-platforms.html`, `creator-business.html`, `candidate-portfolio.html`, `open-ecosystem.html`.
 
 ## Languages
 English, Ukrainian, Russian, French, Italian, Spanish, Simplified Chinese, Korean, Japanese, Dutch, Polish, Australian English, Vietnamese and German. The selector is shared across all pages. Russian is the default locale.
@@ -19,7 +20,7 @@ English, Ukrainian, Russian, French, Italian, Spanish, Simplified Chinese, Korea
 - `timeline.html` — light source-backed chronology and strategic-scope / M&A ledger.
 - `integrations.html` — light product, library, API, agent and compute service routes.
 - `portfolio.html` — light searchable inventory of all 72 asset and 85 repository records.
-- `data/company-map.json` — graph nodes/edges, routes, dated milestones, strategic-scope register, 14 locale dictionaries and link network.
+- `data/company-map.json` — graph nodes/edges, routes, dated milestones, strategic-scope register, 14 locale dictionaries, seven dedicated sector landing pages and link network.
 - `data/ecosystem.json` — registry snapshot with GitHub repository creation dates audited for all 85 records on 2026-12-02.
 - `CHRONOLOGY.md` — detailed evidence chronology and governance/transaction policy.
 - `llms.txt`, `sitemap.xml`, `robots.txt` — machine-readable discovery and crawl entry points.
