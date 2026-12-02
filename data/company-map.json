@@ -302,7 +302,9 @@
       "nodeService": "Service",
       "nodeInfrastructure": "Infrastructure",
       "nodeCandidate": "Candidate",
-      "nodeExternal": "External"
+      "nodeExternal": "External",
+      "createdOn": "Created",
+      "noMatchingRecords": "No matching records."
     },
     "uk": {
       "home": "Головна",
@@ -533,7 +535,9 @@
       "nodeService": "Сервіс",
       "nodeInfrastructure": "Інфраструктура",
       "nodeCandidate": "Кандидат",
-      "nodeExternal": "Зовнішній вузол"
+      "nodeExternal": "Зовнішній вузол",
+      "createdOn": "Створено",
+      "noMatchingRecords": "Збігів не знайдено."
     },
     "ru": {
       "home": "Главная",
@@ -764,7 +768,9 @@
       "nodeService": "Сервис",
       "nodeInfrastructure": "Инфраструктура",
       "nodeCandidate": "Кандидат",
-      "nodeExternal": "Внешний узел"
+      "nodeExternal": "Внешний узел",
+      "createdOn": "Создано",
+      "noMatchingRecords": "Совпадений не найдено."
     },
     "fr": {
       "home": "Accueil",
@@ -995,7 +1001,9 @@
       "nodeService": "Service",
       "nodeInfrastructure": "Infrastructure",
       "nodeCandidate": "Candidat",
-      "nodeExternal": "Externe"
+      "nodeExternal": "Externe",
+      "createdOn": "Créé",
+      "noMatchingRecords": "Aucun résultat correspondant."
     },
     "it": {
       "home": "Home",
@@ -1226,7 +1234,9 @@
       "nodeService": "Servizio",
       "nodeInfrastructure": "Infrastruttura",
       "nodeCandidate": "Candidato",
-      "nodeExternal": "Esterno"
+      "nodeExternal": "Esterno",
+      "createdOn": "Creato",
+      "noMatchingRecords": "Nessun record corrispondente."
     },
     "es": {
       "home": "Inicio",
@@ -1457,7 +1467,9 @@
       "nodeService": "Servicio",
       "nodeInfrastructure": "Infraestructura",
       "nodeCandidate": "Candidato",
-      "nodeExternal": "Externo"
+      "nodeExternal": "Externo",
+      "createdOn": "Creado",
+      "noMatchingRecords": "No hay registros coincidentes."
     },
     "zh": {
       "home": "首页",
@@ -1688,7 +1700,9 @@
       "nodeService": "服务",
       "nodeInfrastructure": "基础设施",
       "nodeCandidate": "候选项",
-      "nodeExternal": "外部"
+      "nodeExternal": "外部",
+      "createdOn": "创建于",
+      "noMatchingRecords": "没有匹配记录。"
     },
     "ko": {
       "home": "홈",
@@ -1919,7 +1933,9 @@
       "nodeService": "서비스",
       "nodeInfrastructure": "인프라",
       "nodeCandidate": "후보",
-      "nodeExternal": "외부"
+      "nodeExternal": "외부",
+      "createdOn": "생성일",
+      "noMatchingRecords": "일치하는 기록이 없습니다."
     },
     "ja": {
       "home": "ホーム",
@@ -2150,7 +2166,9 @@
       "nodeService": "サービス",
       "nodeInfrastructure": "インフラ",
       "nodeCandidate": "候補",
-      "nodeExternal": "外部"
+      "nodeExternal": "外部",
+      "createdOn": "作成日",
+      "noMatchingRecords": "一致するレコードはありません。"
     },
     "nl": {
       "home": "Home",
@@ -2381,7 +2399,9 @@
       "nodeService": "Dienst",
       "nodeInfrastructure": "Infrastructuur",
       "nodeCandidate": "Kandidaat",
-      "nodeExternal": "Extern"
+      "nodeExternal": "Extern",
+      "createdOn": "Aangemaakt",
+      "noMatchingRecords": "Geen overeenkomende records."
     },
     "pl": {
       "home": "Strona główna",
@@ -2612,7 +2632,9 @@
       "nodeService": "Usługa",
       "nodeInfrastructure": "Infrastruktura",
       "nodeCandidate": "Kandydat",
-      "nodeExternal": "Zewnętrzne"
+      "nodeExternal": "Zewnętrzne",
+      "createdOn": "Utworzono",
+      "noMatchingRecords": "Brak pasujących rekordów."
     },
     "en-AU": {
       "home": "Home",
@@ -2843,7 +2865,9 @@
       "nodeService": "Service",
       "nodeInfrastructure": "Infrastructure",
       "nodeCandidate": "Candidate",
-      "nodeExternal": "External"
+      "nodeExternal": "External",
+      "createdOn": "Created",
+      "noMatchingRecords": "No matching records."
     },
     "vi": {
       "home": "Trang chủ",
@@ -3074,7 +3098,9 @@
       "nodeService": "Dịch vụ",
       "nodeInfrastructure": "Hạ tầng",
       "nodeCandidate": "Ứng viên",
-      "nodeExternal": "Bên ngoài"
+      "nodeExternal": "Bên ngoài",
+      "createdOn": "Được tạo",
+      "noMatchingRecords": "Không có bản ghi phù hợp."
     },
     "de": {
       "home": "Startseite",
@@ -3305,7 +3331,9 @@
       "nodeService": "Dienst",
       "nodeInfrastructure": "Infrastruktur",
       "nodeCandidate": "Kandidat",
-      "nodeExternal": "Extern"
+      "nodeExternal": "Extern",
+      "createdOn": "Erstellt",
+      "noMatchingRecords": "Keine passenden Einträge."
     }
   },
   "logos": {

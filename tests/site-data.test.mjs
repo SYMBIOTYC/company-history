@@ -203,3 +203,16 @@ test('inventory and graph machine labels have translations in all locales', asyn
   assert.ok(app.includes("t('assetRecord')"), 'inventory record type must be localized');
   assert.ok(app.includes('inventoryStatusLabel(x.status)'), 'inventory status must be localized');
 });
+
+
+test('inventory type, created-date and empty-result labels are translated', async () => {
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  for (const locale of locales) {
+    assert.ok(map.i18n[locale].createdOn, locale + ' missing createdOn');
+    assert.ok(map.i18n[locale].noMatchingRecords, locale + ' missing noMatchingRecords');
+  }
+  assert.ok(app.includes("t('assetRecord')"), 'asset records need translated type labels');
+  assert.ok(app.includes("t('repositoryRecord')"), 'repository records need translated type labels');
+  assert.ok(app.includes("t('createdOn')"), 'created date label must be translated');
+  assert.ok(app.includes("t('noMatchingRecords')"), 'empty state must be translated');
+});
