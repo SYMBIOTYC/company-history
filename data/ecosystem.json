@@ -1937,25 +1937,173 @@
   ],
   "events": [
     {
-      "date": "2026-11-27",
-      "kind": "discovery",
-      "title": "Первая документированная карта экосистемы",
-      "description": "Зафиксирован базовый обзор owner scopes SYMBIOTYC, SpineAnimator, vladleopold и ukraine-devs. Это инвентаризация репозиториев, а не подтверждение юридического объединения.",
-      "evidence": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/docs/ecosystem-discovery-inventory-2026-11-27.md"
+      "date": "2026-05-04",
+      "kind": "repository-origin",
+      "title": "Spine-Link — первый зафиксированный коммит проекта",
+      "description": "GitHub фиксирует initial commit «Initial Spine-Link site». Это начало истории репозитория и разработки сайта, не дата основания компании или доказательство включения проекта в юридическую группу.",
+      "evidence": "https://github.com/vladleopold/spine-link/commit/ff4aea795ea0b072f17214dc3ecbd1c5215d0d04",
+      "evidence_type": "Git commit"
     },
     {
-      "date": "2026-11-28",
-      "kind": "platform",
-      "title": "Зафиксирована архитектура общей Cloud-платформы",
-      "description": "Документированы границы GROUP, AMPHETAMIN, Worker Registry и классов CLOUD-COMPUTE / CLOUD-CPU / CLOUD-VPS. Источники отделяют наличие кода и CI от production-запуска.",
-      "evidence": "https://github.com/SYMBIOTYC/GROUP"
+      "date": "2026-08-16",
+      "kind": "repository-origin",
+      "title": "CYIDE — создан репозиторий",
+      "description": "GitHub repository metadata указывает дату создания CYIDE. Это техническая дата создания репозитория; дата запуска продукта не установлена.",
+      "evidence": "https://github.com/SYMBIOTYC/CYIDE",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-08-20",
+      "kind": "repository-origin",
+      "title": "CY CLI — создан исходный репозиторий",
+      "description": "Репозиторий Rust CLI создан отдельно от CY_CLI, который реестр классифицирует как репозиторий бинарных релизов. Каноническая связь релизов требует отдельной provenance-проверки.",
+      "evidence": "https://github.com/SYMBIOTYC/cy-cli",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-08-30",
+      "kind": "repository-origin",
+      "title": "CY API Worker — создан репозиторий API",
+      "description": "Появился репозиторий Cloudflare Worker, используемый в контуре CY. Дата не доказывает production-запуск endpoint.",
+      "evidence": "https://github.com/SYMBIOTYC/cy-api-worker",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-10-13",
+      "kind": "repository-origin",
+      "title": "GracePlan — создан репозиторий",
+      "description": "GitHub metadata фиксирует создание репозитория GracePlan под owner scope ukraine-devs. Это дата репозитория, не регистрация компании или подтверждение отдельного партнёрства.",
+      "evidence": "https://github.com/ukraine-devs/GracePlan",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-10-26",
+      "kind": "integration-development",
+      "title": "GracePlan — датированный bridge-коммит",
+      "description": "В истории коммитов найден коммит «Bridge: one chat, one name on both sides», описывающий синхронизацию заголовков и зеркалирование завершённых чатов. Это подтверждение разработки конкретного bridge-поведения, не официальной интеграции OpenAI.",
+      "evidence": "https://github.com/ukraine-devs/GracePlan/commit/b8b002ea8a838e620f08df4230db46981888df42",
+      "evidence_type": "Git commit"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "repository-origin",
+      "title": "SpineAnimator — публичный frontend source и Pages target",
+      "description": "Созданы репозитории spine-web-source и SpineAnimator.github.io; их описания указывают frontend-only исходники и публичную Pages-публикацию. Это репозиторная история публичного интерфейса, не дата основания SpineAnimator.",
+      "evidence": "https://github.com/SpineAnimator/spine-web-source",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-11-21",
+      "kind": "delivery-infrastructure",
+      "title": "SA public runner и export wrappers",
+      "description": "Созданы публичные репозитории sa-public-runner и Spine-Link-project-export; реестр описывает их как GitHub-hosted ephemeral CI и public CI/CD wrapper. Это не подтверждает постоянный compute-сервер.",
+      "evidence": "https://github.com/SpineAnimator/sa-public-runner",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "documentation",
+      "title": "SA-Wiki — создана инженерная база SpineAnimator",
+      "description": "Создан отдельный репозиторий SA-Wiki для технической энциклопедии и индекса инженерных доказательств; его содержимое фиксирует доменную документацию SpineAnimator / 2Spine.",
+      "evidence": "https://github.com/SpineAnimator/SA-wiki",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "cloud-foundation",
+      "title": "Начало публично зафиксированной Cloud foundation",
+      "description": "Созданы публичные репозитории CLOUD, CLOUD-COMPUTE, CLOUD-CPU и CLOUD-VPS. Их наличие фиксирует проектные workstreams и compute-классы, но не доказывает наличие запущенных persistent workers или VPS.",
+      "evidence": "https://github.com/SYMBIOTYC/CLOUD",
+      "evidence_type": "GitHub repository metadata"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "group-control-plane",
+      "title": "SYMBIOTYC GROUP — создан Compute Control Plane repository",
+      "description": "Создан публичный GROUP repository. Реестр классифицирует его как Compute Control Plane; документация отдельно отмечает, что scheduler, dispatcher, worker agent и production dispatch ещё требуют acceptance gates.",
+      "evidence": "https://github.com/SYMBIOTYC/GROUP",
+      "evidence_type": "GitHub repository metadata + registry"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "registry",
+      "title": "Ecosystem Registry — первый инвентаризационный baseline",
+      "description": "Создан канонический реестр активов и репозиториев. Discovery baseline описывал 80 репозиториев и 62 актива; текущий снимок реестра на 2026-12-02 содержит 85 repository records и 72 asset records. Разница отражает последующие дополнения и уточнения, а не число компаний.",
+      "evidence": "https://github.com/SYMBIOTYC/Ecosystem-Registry",
+      "evidence_type": "Registry history"
+    },
+    {
+      "date": "2026-11-27",
+      "kind": "plugin-platform",
+      "title": "SYMBIOTYC PLUGINS — создан публичный plugin hub",
+      "description": "Создан публичный PLUGINS repository и отдельный private backend repository SYMBIOTYC-PLUGINS. Реестр отмечает event contract и read-only CI; production dispatcher ещё не подтверждён.",
+      "evidence": "https://github.com/SYMBIOTYC/PLUGINS",
+      "evidence_type": "GitHub repository metadata + registry"
     },
     {
       "date": "2026-12-02",
-      "kind": "registry",
-      "title": "Снимок Ecosystem Registry: 72 актива и 85 репозиториев",
-      "description": "Канонический реестр содержит 72 asset records и 85 repository metadata records. Это количество записей, не число действующих компаний или production-сервисов.",
-      "evidence": "https://github.com/SYMBIOTYC/Ecosystem-Registry"
+      "kind": "history-platform",
+      "title": "Company History — создана публичная историческая витрина",
+      "description": "Создан репозиторий company-history, добавлены адаптивный сайт, snapshot реестра, chronology и GitHub Pages workflow. Публикация workflow завершилась успешно.",
+      "evidence": "https://github.com/SYMBIOTYC/company-history",
+      "evidence_type": "GitHub repository metadata + successful Actions run"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "cloud-documentation",
+      "title": "Публичная Cloud API Wiki",
+      "description": "В репозитории CLOUD зафиксирован коммит публикации searchable API Wiki с каталогами API/agent/component и Pages workflow.",
+      "evidence": "https://github.com/SYMBIOTYC/CLOUD/commit/321835b5127acd53f6e9db76cb1e77d0a242fa40",
+      "evidence_type": "Git commit"
     }
-  ]
+  ],
+  "relationships": [
+    {
+      "from": "SYMBIOTYC",
+      "to": "SpineAnimator / SA / 2Spine",
+      "type": "owner-declared governance / product relationship",
+      "status": "PARTIAL",
+      "note": "SA-Wiki documents the operating model; repository owner, legal title and IP transfer remain separate evidence fields.",
+      "source": "https://github.com/SpineAnimator/SA-wiki"
+    },
+    {
+      "from": "SYMBIOTYC",
+      "to": "ukraine-devs / GracePlan",
+      "type": "strategic group scope / technical integration candidate",
+      "status": "PARTIAL",
+      "note": "GracePlan repository and bridge source exist; legal ownership and formal partnership agreement not established.",
+      "source": "https://github.com/ukraine-devs/GracePlan"
+    },
+    {
+      "from": "SYMBIOTYC Cloud",
+      "to": "GROUP / Worker Registry / compute classes",
+      "type": "internal architecture dependency",
+      "status": "DEVELOPMENT",
+      "note": "Control-plane and worker contracts are documented; production scheduler/dispatch and persistent compute are not verified.",
+      "source": "https://github.com/SYMBIOTYC/GROUP"
+    },
+    {
+      "from": "SYMBIOTYC projects",
+      "to": "awesome-selfhosted / awesome-selfhosted-data",
+      "type": "external catalog data source",
+      "status": "DEVELOPMENT",
+      "note": "Registry records a pinned upstream data commit; this is a technical data dependency, not an endorsement, commercial partnership or acquisition.",
+      "source": "https://github.com/awesome-selfhosted/awesome-selfhosted-data"
+    },
+    {
+      "from": "Spine-Link / 2Spine / 3Spine",
+      "to": "SYMBIOTYC group portfolio",
+      "type": "owner-declared strategic scope; legal/IP ownership unresolved",
+      "status": "PARTIAL",
+      "note": "User-declared strategy and SA-Wiki governance evidence exist; vladleopold repositories are not automatically legal subsidiaries or acquired entities.",
+      "source": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI"
+    }
+  ],
+  "methodology": {
+    "snapshot": "2026-12-02",
+    "date_policy": "Dates labelled repository-origin come from GitHub repository created_at metadata. Commit dates come from Git commit metadata. Neither is treated as company founding, product launch, acquisition or merger date.",
+    "mna_policy": "No completed legal merger, acquisition, equity transfer or IP transfer is asserted without primary documentary evidence. No partnership agreement is asserted from a repository link or technical integration.",
+    "owner_policy": "GitHub repository owner, strategic governance owner, operator and legal/IP owner remain separate fields.",
+    "status_policy": "Repository existence, source code, CI, configured deployment, live health and end-to-end production acceptance are distinct evidence levels."
+  }
 }
