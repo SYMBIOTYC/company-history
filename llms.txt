@@ -29,3 +29,19 @@ Repository creation date is not company founding or product launch. Strategic sc
 - https://symbiotyc.github.io/company-history/timeline.html
 - https://symbiotyc.github.io/company-history/integrations.html
 - https://symbiotyc.github.io/company-history/portfolio.html
+
+## Additional evidence documents
+- https://github.com/SYMBIOTYC/company-history/blob/main/CHRONOLOGY.md
+- https://github.com/SYMBIOTYC/company-history/tree/main/docs
+- https://github.com/SYMBIOTYC/company-history/blob/main/docs/STRATEGIC-CONSOLIDATION-REGISTER.md
+- https://github.com/SYMBIOTYC/company-history/blob/main/docs/TECHNOLOGY-INTEGRATION-ROUTES.md
+- https://github.com/SYMBIOTYC/company-history/blob/main/docs/SECTOR-CAPABILITY-MAP.md
+- https://github.com/SYMBIOTYC/company-history/blob/main/docs/SEO-AND-AI-DISCOVERY.md
+
+## Service and product surfaces
+- https://spine-link.vercel.app/ — Spine-Link public interface supplied by product owner.
+- https://graceplanner.vercel.app/ — GracePlan web application target.
+- https://cyborg-plum.vercel.app/ — Cyborg site target.
+- https://vladleopold.github.io/3Spine/ — 3Spine public browser interface.
+- https://cy.symbiotyc.workers.dev/v1 — CY API endpoint reference; health not verified.
+- https://symbiotyc.github.io/CLOUD/ — Cloud API Wiki Pages target; live status not verified.
