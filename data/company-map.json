@@ -2826,6 +2826,20 @@
         "SYMBIOTYC/CY_CLI",
         "SYMBIOTYC/cy-api-worker",
         "SYMBIOTYC/PLUGINS"
+      ],
+      "page": "ai.html",
+      "route_ids": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "seo_keywords": [
+        "AI coding agent",
+        "developer automation",
+        "CYIDE",
+        "Rust CLI",
+        "MCP tools",
+        "model routing"
       ]
     },
     {
@@ -2857,6 +2871,21 @@
         "SYMBIOTYC/GROUP",
         "SYMBIOTYC/Worker-Registry",
         "SYMBIOTYC/Ecosystem-Registry"
+      ],
+      "page": "cloud.html",
+      "route_ids": [
+        "r3",
+        "r4",
+        "r5",
+        "r9"
+      ],
+      "seo_keywords": [
+        "cloud control plane",
+        "compute federation",
+        "worker registry",
+        "Cloudflare Workers",
+        "D1",
+        "MCP"
       ]
     },
     {
@@ -2888,6 +2917,19 @@
         "vladleopold/2Spine",
         "vladleopold/3Spine",
         "vladleopold/spine-link"
+      ],
+      "page": "animation.html",
+      "route_ids": [
+        "r6",
+        "r7"
+      ],
+      "seo_keywords": [
+        "SpineAnimator",
+        "2Spine",
+        "PSD to Spine",
+        "Spine animation pipeline",
+        "visual audit",
+        "Spine-Link"
       ]
     },
     {
@@ -2910,6 +2952,17 @@
       "repositories": [
         "ukraine-devs/GracePlan",
         "ukraine-devs/Wiki"
+      ],
+      "page": "work-platforms.html",
+      "route_ids": [
+        "r8"
+      ],
+      "seo_keywords": [
+        "GracePlan",
+        "browser automation",
+        "desktop relay",
+        "work platform",
+        "deal guarantee"
       ]
     },
     {
@@ -2921,7 +2974,15 @@
         "business products — to be inventoried"
       ],
       "technologies": [],
-      "repositories": []
+      "repositories": [],
+      "page": "creator-business.html",
+      "route_ids": [],
+      "seo_keywords": [
+        "creator technology",
+        "business products",
+        "creator services",
+        "digital products"
+      ]
     },
     {
       "id": "portfolio",
@@ -2945,6 +3006,16 @@
         "vladleopold/spine-link",
         "vladleopold/ZeyWinAdsSDK-Unity",
         "vladleopold/symbiotyc-js-runtime"
+      ],
+      "page": "candidate-portfolio.html",
+      "route_ids": [
+        "r7"
+      ],
+      "seo_keywords": [
+        "personal owner repositories",
+        "Spine tooling candidates",
+        "ZeyWin Ads SDK",
+        "QuickJS WASM"
       ]
     },
     {
@@ -2967,6 +3038,18 @@
       "repositories": [
         "awesome-selfhosted/awesome-selfhosted",
         "awesome-selfhosted/awesome-selfhosted-data"
+      ],
+      "page": "open-ecosystem.html",
+      "route_ids": [
+        "r10"
+      ],
+      "seo_keywords": [
+        "open source infrastructure",
+        "SearXNG",
+        "Meilisearch",
+        "OpenSearch",
+        "Ollama",
+        "Forgejo"
       ]
     }
   ]
