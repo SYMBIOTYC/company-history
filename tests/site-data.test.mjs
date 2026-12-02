@@ -169,3 +169,26 @@ test('timeline renderer reads localized fields and keeps evidence links intact',
   assert.ok(app.includes("eventText(e,'reason')"), 'timeline reason must be localized');
   assert.ok(app.includes("eventText(e,'effect')"), 'timeline effect must be localized');
 });
+
+
+test('all ten technology routes have localized labels, statuses, effects and evidence classes', () => {
+  const kindKeys = {"documented":"routeKindDocumented","partial":"routeKindPartial","candidate":"routeKindCandidate","external":"routeKindExternal"};
+  assert.equal(map.routes.length, 10);
+  for (const locale of locales) {
+    for (const key of Object.values(kindKeys)) assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
+    for (const route of map.routes) {
+      for (const field of ['label','evidence_status','effect']) {
+        const key = 'route_' + route.id + '_' + field;
+        assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
+      }
+    }
+  }
+});
+test('technology route renderer uses translated metadata and preserves endpoint identities', async () => {
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  assert.ok(app.includes("const routeText=(r,field)=>"), 'route translation helper is required');
+  assert.ok(app.includes("routeText(r,'label')"), 'route label must be localized');
+  assert.ok(app.includes("routeText(r,'evidence_status')"), 'evidence status must be localized');
+  assert.ok(app.includes("routeText(r,'effect')"), 'route effect must be localized');
+  assert.ok(app.includes('t(kindKeys[r.kind])'), 'route evidence class must be localized');
+});
