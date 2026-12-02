@@ -45,3 +45,12 @@ Repository creation date is not company founding or product launch. Strategic sc
 - https://vladleopold.github.io/3Spine/ — 3Spine public browser interface.
 - https://cy.symbiotyc.workers.dev/v1 — CY API endpoint reference; health not verified.
 - https://symbiotyc.github.io/CLOUD/ — Cloud API Wiki Pages target; live status not verified.
+
+## Sector landing pages
+- https://symbiotyc.github.io/company-history/sectors/ai.html
+- https://symbiotyc.github.io/company-history/sectors/cloud.html
+- https://symbiotyc.github.io/company-history/sectors/animation.html
+- https://symbiotyc.github.io/company-history/sectors/work-platforms.html
+- https://symbiotyc.github.io/company-history/sectors/creator-business.html
+- https://symbiotyc.github.io/company-history/sectors/candidate-portfolio.html
+- https://symbiotyc.github.io/company-history/sectors/open-ecosystem.html
