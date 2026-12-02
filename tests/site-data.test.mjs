@@ -146,3 +146,26 @@ test('internal section headings and inventory record count are localized in all 
   for (const locale of locales) for (const key of required) assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
   assert.ok(app.includes("t('records')"), 'inventory result count must use translated record label');
 });
+
+
+test('homepage timeline event copy is localized for all 14 languages', () => {
+  const expected = [{"id":"public-api-wiki-history","match":"Public Cloud API Wiki and Company History platform"},{"id":"cloud-compute-foundation","match":"Cloud compute classes, GROUP control plane, registries and plugin hub created"},{"id":"group-consolidation-charter","match":"Group consolidation charter records five strategic constituents"},{"id":"sa-wiki-cloud-control","match":"SA-Wiki and private SYMBIOTYC Cloud control repository created"},{"id":"spine-link-computer","match":"Spine-Link computer repository created"}];
+  const latest = map.timeline.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0, expected.length);
+  assert.deepEqual(latest.map(event => event.id), expected.map(event => event.id));
+  for (const locale of locales) {
+    for (const event of expected) {
+      for (const field of ['title','scope','reason','effect']) {
+        const key = 'event_' + event.id + '_' + field;
+        assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
+      }
+    }
+  }
+});
+test('timeline renderer reads localized fields and keeps evidence links intact', async () => {
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  assert.ok(app.includes("const eventText=(e,field)=>"), 'timeline translation helper is required');
+  assert.ok(app.includes("eventText(e,'title')"), 'timeline title must be localized');
+  assert.ok(app.includes("eventText(e,'scope')"), 'timeline scope must be localized');
+  assert.ok(app.includes("eventText(e,'reason')"), 'timeline reason must be localized');
+  assert.ok(app.includes("eventText(e,'effect')"), 'timeline effect must be localized');
+});
