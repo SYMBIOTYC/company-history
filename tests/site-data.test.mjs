@@ -192,3 +192,14 @@ test('technology route renderer uses translated metadata and preserves endpoint 
   assert.ok(app.includes("routeText(r,'effect')"), 'route effect must be localized');
   assert.ok(app.includes('t(kindKeys[r.kind])'), 'route evidence class must be localized');
 });
+
+
+test('inventory and graph machine labels have translations in all locales', async () => {
+  const keys = ["assetRecord","repositoryRecord","statusUnverified","statusDevelopment","statusConfigured","nodeRoot","nodeSector","nodeSectorCandidate","nodeSectorExternal","nodeProduct","nodeService","nodeInfrastructure","nodeCandidate","nodeExternal"];
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  for (const locale of locales) for (const key of keys) assert.ok(map.i18n[locale][key], locale + ' missing ' + key);
+  for (const status of ['UNVERIFIED','DEVELOPMENT','CONFIGURED']) assert.ok(app.includes(status), 'missing inventory status ' + status);
+  assert.ok(app.includes('nodeKindLabel(x.kind)'), 'mobile graph node kind must be localized');
+  assert.ok(app.includes("t('assetRecord')"), 'inventory record type must be localized');
+  assert.ok(app.includes('inventoryStatusLabel(x.status)'), 'inventory status must be localized');
+});
