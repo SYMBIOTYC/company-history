@@ -251,3 +251,17 @@ test('sector cards and detail pages use localized capability and route metadata'
   assert.ok(app.includes("routeText(r,'effect')"), 'sector route effect must be localized');
   assert.ok(app.includes("t(routeKindKeys[r.kind])"), 'sector route class must be localized');
 });
+
+
+test('mobile navigation has keyboard focus management and accessible control relationships', async () => {
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  const css = await readFile(new URL('../assets/site.css', import.meta.url), 'utf8');
+  assert.ok(app.includes("button.setAttribute('aria-controls','mobileDrawer')"), 'menu button must reference its controlled drawer');
+  assert.ok(app.includes("drawer.querySelector('nav').setAttribute('data-i18n-aria','navPrimary')"), 'drawer navigation must have a translated accessible name');
+  assert.ok(app.includes("drawer.querySelector('.mobile-drawer-close').focus()"), 'opening the drawer must move focus inside');
+  assert.ok(app.includes('if(e.key===\'Tab\')'), 'drawer must trap keyboard tab navigation');
+  assert.ok(app.includes('close(true)'), 'Escape must restore focus to the menu toggle');
+  assert.ok(css.includes(':focus-visible'), 'keyboard focus indicators must be visible');
+  assert.ok(css.includes('min-height:calc(100vh - 66px);min-height:calc(100svh - 66px)'), 'mobile hero needs a legacy viewport fallback');
+  assert.ok(css.includes('html,body{overflow-x:hidden}'), 'mobile layout must prevent horizontal page overflow');
+});
