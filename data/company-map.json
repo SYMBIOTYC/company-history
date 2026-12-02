@@ -179,7 +179,9 @@
       "historyLabel": "Dated history",
       "historySub": "Corporate events and engineering milestones",
       "mnaLabel": "Consolidation record",
-      "portalLabel": "Source and service network"
+      "portalLabel": "Source and service network",
+      "candidateTitle": "Personal-owner candidate portfolio",
+      "candidateDesc": "44 repositories under a personal GitHub owner. Product relationships are reviewed individually; the whole set is not treated as group-owned."
     },
     "uk": {
       "home": "Головна",
@@ -287,7 +289,9 @@
       "historyLabel": "Датована історія",
       "historySub": "Корпоративні події та інженерні віхи",
       "mnaLabel": "Реєстр консолідації",
-      "portalLabel": "Мережа джерел і сервісів"
+      "portalLabel": "Мережа джерел і сервісів",
+      "candidateTitle": "Кандидатний портфель персонального власника",
+      "candidateDesc": "44 репозиторії персонального GitHub-власника. Продуктові зв’язки перевіряються окремо; весь набір не вважається власністю групи."
     },
     "ru": {
       "home": "Главная",
@@ -395,7 +399,9 @@
       "historyLabel": "Датированная история",
       "historySub": "Корпоративные события и инженерные вехи",
       "mnaLabel": "Реестр консолидации",
-      "portalLabel": "Сеть источников и сервисов"
+      "portalLabel": "Сеть источников и сервисов",
+      "candidateTitle": "Кандидатный портфель персонального владельца",
+      "candidateDesc": "44 репозитория персонального владельца GitHub. Продуктовые связи проверяются по отдельности; весь набор не считается собственностью группы."
     },
     "fr": {
       "home": "Accueil",
@@ -503,7 +509,9 @@
       "historyLabel": "Historique daté",
       "historySub": "Événements du groupe et jalons d’ingénierie",
       "mnaLabel": "Registre de consolidation",
-      "portalLabel": "Réseau de sources et services"
+      "portalLabel": "Réseau de sources et services",
+      "candidateTitle": "Portefeuille candidat du propriétaire personnel",
+      "candidateDesc": "44 dépôts sous un propriétaire GitHub personnel. Les liens produits sont examinés individuellement ; l’ensemble n’est pas considéré comme appartenant au groupe."
     },
     "it": {
       "home": "Home",
@@ -611,7 +619,9 @@
       "historyLabel": "Storia datata",
       "historySub": "Eventi aziendali e tappe ingegneristiche",
       "mnaLabel": "Registro di consolidamento",
-      "portalLabel": "Rete di fonti e servizi"
+      "portalLabel": "Rete di fonti e servizi",
+      "candidateTitle": "Portfolio candidato del proprietario personale",
+      "candidateDesc": "44 repository sotto un proprietario GitHub personale. I rapporti con i prodotti sono verificati singolarmente; l’intero insieme non è considerato di proprietà del gruppo."
     },
     "es": {
       "home": "Inicio",
@@ -719,7 +729,9 @@
       "historyLabel": "Historia fechada",
       "historySub": "Eventos corporativos e hitos de ingeniería",
       "mnaLabel": "Registro de consolidación",
-      "portalLabel": "Red de fuentes y servicios"
+      "portalLabel": "Red de fuentes y servicios",
+      "candidateTitle": "Cartera candidata del propietario personal",
+      "candidateDesc": "44 repositorios bajo un propietario personal de GitHub. Las relaciones de producto se revisan individualmente; el conjunto no se considera propiedad del grupo."
     },
     "zh": {
       "home": "首页",
@@ -827,7 +839,9 @@
       "historyLabel": "有日期的历史",
       "historySub": "集团事件与工程里程碑",
       "mnaLabel": "整合登记",
-      "portalLabel": "来源与服务网络"
+      "portalLabel": "来源与服务网络",
+      "candidateTitle": "个人所有者候选组合",
+      "candidateDesc": "个人GitHub所有者名下的44个仓库。逐项审查产品关系；整个集合不被视为集团所有。"
     },
     "ko": {
       "home": "홈",
@@ -935,7 +949,9 @@
       "historyLabel": "날짜가 있는 역사",
       "historySub": "그룹 이벤트 및 엔지니어링 이정표",
       "mnaLabel": "통합 등록부",
-      "portalLabel": "출처 및 서비스 네트워크"
+      "portalLabel": "출처 및 서비스 네트워크",
+      "candidateTitle": "개인 소유자 후보 포트폴리오",
+      "candidateDesc": "개인 GitHub 소유자 아래의 44개 저장소입니다. 제품 관계는 개별 검토하며 전체를 그룹 소유로 간주하지 않습니다."
     },
     "ja": {
       "home": "ホーム",
@@ -1043,7 +1059,9 @@
       "historyLabel": "日付付きの沿革",
       "historySub": "グループイベントとエンジニアリングマイルストーン",
       "mnaLabel": "統合台帳",
-      "portalLabel": "ソースとサービスのネットワーク"
+      "portalLabel": "ソースとサービスのネットワーク",
+      "candidateTitle": "個人オーナー候補ポートフォリオ",
+      "candidateDesc": "個人GitHubオーナー配下の44リポジトリ。製品との関係は個別に確認し、全体をグループ所有とは扱いません。"
     },
     "nl": {
       "home": "Home",
@@ -1151,7 +1169,9 @@
       "historyLabel": "Gedateerde geschiedenis",
       "historySub": "Groepsgebeurtenissen en technische mijlpalen",
       "mnaLabel": "Consolidatieregister",
-      "portalLabel": "Bronnen- en dienstennetwerk"
+      "portalLabel": "Bronnen- en dienstennetwerk",
+      "candidateTitle": "Kandidaatportfolio van persoonlijke eigenaar",
+      "candidateDesc": "44 repositories onder een persoonlijke GitHub-eigenaar. Productrelaties worden afzonderlijk beoordeeld; de hele set geldt niet als groepseigendom."
     },
     "pl": {
       "home": "Strona główna",
@@ -1259,7 +1279,9 @@
       "historyLabel": "Historia z datami",
       "historySub": "Wydarzenia grupowe i kamienie milowe inżynierii",
       "mnaLabel": "Rejestr konsolidacji",
-      "portalLabel": "Sieć źródeł i usług"
+      "portalLabel": "Sieć źródeł i usług",
+      "candidateTitle": "Kandydackie portfolio prywatnego właściciela",
+      "candidateDesc": "44 repozytoria prywatnego właściciela GitHub. Relacje produktowe są weryfikowane osobno; cały zestaw nie jest uznawany za własność grupy."
     },
     "en-AU": {
       "home": "Home",
@@ -1367,7 +1389,9 @@
       "historyLabel": "Dated history",
       "historySub": "Corporate events and engineering milestones",
       "mnaLabel": "Consolidation register",
-      "portalLabel": "Source and service network"
+      "portalLabel": "Source and service network",
+      "candidateTitle": "Personal-owner candidate portfolio",
+      "candidateDesc": "44 repositories under a personal GitHub owner. Product relationships are checked individually; the entire set is not treated as group-owned."
     },
     "vi": {
       "home": "Trang chủ",
@@ -1475,7 +1499,9 @@
       "historyLabel": "Lịch sử có ngày",
       "historySub": "Sự kiện tập đoàn và mốc kỹ thuật",
       "mnaLabel": "Sổ đăng ký hợp nhất",
-      "portalLabel": "Mạng nguồn và dịch vụ"
+      "portalLabel": "Mạng nguồn và dịch vụ",
+      "candidateTitle": "Danh mục ứng viên của chủ sở hữu cá nhân",
+      "candidateDesc": "44 kho mã thuộc một chủ sở hữu GitHub cá nhân. Quan hệ sản phẩm được kiểm tra riêng; toàn bộ tập hợp không được coi là tài sản của nhóm."
     },
     "de": {
       "home": "Startseite",
@@ -1583,7 +1609,9 @@
       "historyLabel": "Datierte Geschichte",
       "historySub": "Gruppenereignisse und technische Meilensteine",
       "mnaLabel": "Konsolidierungsregister",
-      "portalLabel": "Quellen- und Servicenetz"
+      "portalLabel": "Quellen- und Servicenetz",
+      "candidateTitle": "Kandidatenportfolio des persönlichen Eigentümers",
+      "candidateDesc": "44 Repositories unter einem persönlichen GitHub-Eigentümer. Produktbeziehungen werden einzeln geprüft; die gesamte Sammlung gilt nicht als Gruppeneigentum."
     }
   },
   "logos": {
