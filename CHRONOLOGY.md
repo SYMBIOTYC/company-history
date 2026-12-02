@@ -13,9 +13,11 @@ Dates marked **repository created** are GitHub repository metadata dates, not co
 | Date | Milestone | Evidence |
 |---|---|---|
 | 2026-05-04 | Spine-Link initial commit: “Initial Spine-Link site” | [Commit](https://github.com/vladleopold/spine-link/commit/ff4aea795ea0b072f17214dc3ecbd1c5215d0d04) |
+| 2026-08-04 | CY-cyborg_model repository created; model release/deployment not established | [Repository](https://github.com/SYMBIOTYC/CY-cyborg_model) |
 | 2026-08-16 | CYIDE repository created | [Repository](https://github.com/SYMBIOTYC/CYIDE) |
 | 2026-08-20 | CY CLI source repository created | [Repository](https://github.com/SYMBIOTYC/cy-cli) |
 | 2026-08-30 | CY API Worker repository created | [Repository](https://github.com/SYMBIOTYC/cy-api-worker) |
+| 2026-09-06 | CY Rust networking/terminal components created; descriptions call them forks, GitHub `fork` metadata is false | [tokio-tungstenite](https://github.com/SYMBIOTYC/tokio-tungstenite) · [tungstenite-rs](https://github.com/SYMBIOTYC/tungstenite-rs) · [crossterm](https://github.com/SYMBIOTYC/crossterm) |
 | 2026-10-13 | GracePlan repository created under ukraine-devs | [Repository](https://github.com/ukraine-devs/GracePlan) |
 | 2026-10-26 | Dated GracePlan bridge commit for chat title/mirroring behavior | [Commit](https://github.com/ukraine-devs/GracePlan/commit/b8b002ea8a838e620f08df4230db46981888df42) |
 | 2026-11-12 | SpineAnimator frontend source and public Pages repository created | [Source](https://github.com/SpineAnimator/spine-web-source) |
