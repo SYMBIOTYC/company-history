@@ -2372,6 +2372,26 @@
   ],
   "timeline": [
     {
+      "date": "2026-04-07",
+      "date_type": "repository-origin",
+      "title": "First repository in the personal-owner discovery scope",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "The earliest currently verified repository among the 44 vladleopold owner-scope records is Casino.",
+      "effect": "This marks the beginning of the currently inventoried personal-owner repository timeline, not the founding of SYMBIOTYC or a group company.",
+      "source": "https://github.com/vladleopold/Casino",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
+      "date": "2026-04-29",
+      "date_type": "repository-origin",
+      "title": "Early Spine-related repository under personal owner scope",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "The vladleopold/spine repository appears before the first Spine-Link commit.",
+      "effect": "It provides an earlier trace of Spine-related experimentation; it does not establish group ownership or acquisition.",
+      "source": "https://github.com/vladleopold/spine",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
       "date": "2026-05-04",
       "date_type": "commit",
       "title": "Spine-Link — first traceable project commit",
@@ -2380,6 +2400,46 @@
       "effect": "Creates an early browser-preview and portfolio workstream; repository is under personal owner scope, not proof of group membership.",
       "source": "https://github.com/vladleopold/spine-link/commit/ff4aea795ea0b072f17214dc3ecbd1c5215d0d04",
       "evidence": "Git commit"
+    },
+    {
+      "date": "2026-05-13",
+      "date_type": "repository-origin",
+      "title": "Personal-owner product portfolio expands",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "SpineOutsource, SpineVersion, SlotSpot, vlAds and multi-shop repositories appear across May 2026.",
+      "effect": "The inventory records animation, advertising, commerce and gaming candidates separately; none is automatically treated as a group subsidiary.",
+      "source": "https://github.com/vladleopold/SpineOutsource",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
+      "date": "2026-07-15",
+      "date_type": "repository-origin",
+      "title": "Cyborg repository created in personal-owner scope",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "A cyborg repository appears before the SYMBIOTYC CY model repository.",
+      "effect": "It is a candidate historical signal only; no corporate transfer or identity equivalence is inferred.",
+      "source": "https://github.com/vladleopold/cyborg",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
+      "date": "2026-07-23",
+      "date_type": "repository-origin",
+      "title": "ZeyWin and Aimator web repositories created",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "Two public website repositories enter the personal-owner inventory.",
+      "effect": "They establish product/site development traces; brand operation and group ownership remain unverified.",
+      "source": "https://github.com/vladleopold/zey-win.github.io",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
+      "date": "2026-08-01",
+      "date_type": "repository-origin",
+      "title": "Personal AI agent and coding-tool repositories appear",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "hermes-agent and codex repositories are created under the personal owner scope.",
+      "effect": "They form a candidate developer-agent portfolio, not evidence of acquisition by SYMBIOTYC.",
+      "source": "https://github.com/vladleopold/hermes-agent",
+      "evidence": "GitHub repository created_at metadata"
     },
     {
       "date": "2026-08-04",
@@ -2412,6 +2472,16 @@
       "evidence": "GitHub created_at metadata"
     },
     {
+      "date": "2026-08-29",
+      "date_type": "repository-origin",
+      "title": "2Spine and test probe repositories created",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "The private 2Spine repository and public 2Spine_test_probe are created on the same day.",
+      "effect": "This is the first verified repository creation date for 2Spine in the current owner-scope inventory; it is not a legal integration date.",
+      "source": "https://github.com/vladleopold/2Spine",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
       "date": "2026-08-30",
       "date_type": "repository-origin",
       "title": "CY API Worker repository created",
@@ -2422,6 +2492,16 @@
       "evidence": "GitHub created_at metadata"
     },
     {
+      "date": "2026-09-01",
+      "date_type": "repository-origin",
+      "title": "ZeyWin Ads SDK repository created",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "A Unity mobile advertising SDK repository appears in the personal-owner portfolio.",
+      "effect": "Adds a documented Unity ad-format and mediation technology workstream; corporate ownership remains unverified.",
+      "source": "https://github.com/vladleopold/ZeyWinAdsSDK-Unity",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
       "date": "2026-09-06",
       "date_type": "repository-origin",
       "title": "CY Rust networking and terminal components created",
@@ -2430,6 +2510,26 @@
       "effect": "Adds proxy-capable WebSocket/networking and terminal dependencies. GitHub metadata reports fork=false, so they are not represented as formal GitHub forks.",
       "source": "https://github.com/SYMBIOTYC/tokio-tungstenite",
       "evidence": "GitHub metadata + repository descriptions"
+    },
+    {
+      "date": "2026-09-15",
+      "date_type": "repository-origin",
+      "title": "Spine conversion and portfolio utilities expand",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "Spinefolio and save2spine repositories are created, followed by SpineSkeletonDataConverter on 22 September.",
+      "effect": "Adds more specific Spine project packaging, conversion and data-processing tool candidates.",
+      "source": "https://github.com/vladleopold/save2spine",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
+      "date": "2026-09-24",
+      "date_type": "repository-origin",
+      "title": "3Spine-core and Blender-to-Spine exporter created",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "A private converter engine and a Blender export add-on enter the repository inventory.",
+      "effect": "Expands the animation toolchain toward PSD/Spine conversion and 2D mesh export; ownership transfer remains unverified.",
+      "source": "https://github.com/vladleopold/3Spine-core",
+      "evidence": "GitHub repository created_at metadata"
     },
     {
       "date": "2026-10-13",
@@ -2452,6 +2552,16 @@
       "evidence": "Git commit"
     },
     {
+      "date": "2026-11-07",
+      "date_type": "repository-origin",
+      "title": "Spine animation libraries created",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "Private spine-library and related animation library repositories appear in the personal-owner scope.",
+      "effect": "Adds reusable animation and asset-library workstreams; library provenance and IP scope require individual review.",
+      "source": "https://github.com/vladleopold/spine-library",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
       "date": "2026-11-12",
       "date_type": "repository-origin",
       "title": "SpineAnimator public frontend and Pages repositories created",
@@ -2462,6 +2572,16 @@
       "evidence": "GitHub created_at metadata"
     },
     {
+      "date": "2026-11-18",
+      "date_type": "repository-origin",
+      "title": "Symbiotyc JS Runtime repository created",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "A private repository description identifies an isolated QuickJS WASM runtime.",
+      "effect": "Adds a browser/runtime technology candidate; implementation audit and group ownership remain open.",
+      "source": "https://github.com/vladleopold/symbiotyc-js-runtime",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
       "date": "2026-11-21",
       "date_type": "repository-origin",
       "title": "SA runner, export and visual-audit repositories created",
@@ -2470,6 +2590,26 @@
       "effect": "Adds an ephemeral CI and delivery layer. GitHub-hosted runners are not persistent compute servers.",
       "source": "https://github.com/SpineAnimator/sa-public-runner",
       "evidence": "GitHub created_at metadata"
+    },
+    {
+      "date": "2026-11-22",
+      "date_type": "repository-origin",
+      "title": "SA PSD runner and export support appear",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "The personal-owner sa-psd-runner repository is created shortly after the SpineAnimator public runner/export repositories.",
+      "effect": "Adds another runner/export workstream to the candidate inventory; runtime and governance boundaries need reconciliation.",
+      "source": "https://github.com/vladleopold/sa-psd-runner",
+      "evidence": "GitHub repository created_at metadata"
+    },
+    {
+      "date": "2026-11-24",
+      "date_type": "repository-origin",
+      "title": "Spine-Link computer repository created",
+      "scope": "Personal-owner discovery inventory · not group ownership",
+      "reason": "A computer-side runner/automation repository is created under personal owner scope.",
+      "effect": "Adds a computer/automation infrastructure candidate associated with Spine-Link; persistent production status is not inferred.",
+      "source": "https://github.com/vladleopold/spine-link-computer",
+      "evidence": "GitHub repository created_at metadata"
     },
     {
       "date": "2026-11-26",
@@ -2483,16 +2623,6 @@
     },
     {
       "date": "2026-11-27",
-      "date_type": "strategic-scope",
-      "title": "Group consolidation charter records five strategic constituents",
-      "scope": "SYMBIOTYC · CY Software · SA/2Spine · inna kuvardina · ukraine-devs",
-      "reason": "Leadership records a target group architecture with shared Cloud foundation and autonomous market sectors.",
-      "effect": "Establishes strategic consolidation scope and governance direction. It does not prove that legal mergers, acquisitions or IP transfers closed on this date.",
-      "source": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/docs/group-consolidation-and-cloud-architecture-charter.md",
-      "evidence": "Dated strategic charter"
-    },
-    {
-      "date": "2026-11-27",
       "date_type": "repository-origin",
       "title": "Cloud compute classes, GROUP control plane, registries and plugin hub created",
       "scope": "Shared SYMBIOTYC Cloud foundation",
@@ -2500,6 +2630,16 @@
       "effect": "Adds shared architecture workstreams for compute, worker identity, asset inventory and plugin orchestration. Repository creation is not proof of production capacity.",
       "source": "https://github.com/SYMBIOTYC/GROUP",
       "evidence": "GitHub created_at metadata + registry"
+    },
+    {
+      "date": "2026-11-27",
+      "date_type": "strategic-scope",
+      "title": "Group consolidation charter records five strategic constituents",
+      "scope": "SYMBIOTYC · CY Software · SA/2Spine · inna kuvardina · ukraine-devs",
+      "reason": "Leadership records a target group architecture with shared Cloud foundation and autonomous market sectors.",
+      "effect": "Establishes strategic consolidation scope and governance direction. It does not prove that legal mergers, acquisitions or IP transfers closed on this date.",
+      "source": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/docs/group-consolidation-and-cloud-architecture-charter.md",
+      "evidence": "Dated strategic charter"
     },
     {
       "date": "2026-12-02",
