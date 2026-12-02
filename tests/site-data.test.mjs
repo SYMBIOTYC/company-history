@@ -85,3 +85,19 @@ test('each sector has a dedicated landing page and route metadata', () => {
     assert.ok(Array.isArray(sector.seo_keywords));
   }
 });
+
+
+test('homepage interface copy is translated and bound for every supported locale', async () => {
+  const required = ["graphLiveLabel","graphAria","legendDocumented","legendStrategic","legendCandidate","legendExternal","domainAiLabel","domainCloudLabel","domainProductionLabel","domainWorkLabel","domainCreatorLabel","domainOpenLabel","legalBadge","legalContext","transactionRegister","evidenceSnapshot","evidencePolicyDetail","snapshotLine","mobileGroupSub","navOpen","navClose","navToggle","navPrimary"];
+  const dynamicKeys = ['mobileGroupSub','navOpen','navClose','navToggle','navPrimary'];
+  const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  const app = await readFile(new URL('../assets/site.js', import.meta.url), 'utf8');
+  for (const key of required) {
+    assert.ok(home.includes('data-i18n="' + key + '"') || home.includes('data-i18n-aria="' + key + '"') || dynamicKeys.includes(key), 'homepage missing binding for ' + key);
+  }
+  for (const locale of locales) {
+    for (const key of required) assert.ok(map.i18n[locale][key], locale + ' missing homepage translation ' + key);
+  }
+  assert.ok(app.includes("$$('[data-i18n-aria]')"), 'accessible labels must update on language change');
+  assert.ok(app.includes('meta[property="og:description"]'), 'Open Graph description must update with selected language');
+});
