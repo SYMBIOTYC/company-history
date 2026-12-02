@@ -1711,7 +1711,8 @@
         "description": "Umbrella group scope and architecture authority. The legal entity, brand title and equity structure require separate primary evidence.",
         "owner": "SYMBIOTYC",
         "status": "strategic-scope",
-        "source": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/docs/group-consolidation-and-cloud-architecture-charter.md"
+        "source": "https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI/blob/main/docs/group-consolidation-and-cloud-architecture-charter.md",
+        "mark": "./assets/marks/symbiotyc.svg"
       },
       {
         "id": "ai",
@@ -1723,7 +1724,8 @@
         "owner": "SYMBIOTYC",
         "logo": "SYMBIOTYC",
         "description": "CY developer automation domain: coding agent, model and gateway routing, VS Code extension, Rust CLI, API worker and plugin/tool runtimes.",
-        "href": "https://github.com/SYMBIOTYC/CYIDE"
+        "href": "https://github.com/SYMBIOTYC/CYIDE",
+        "mark": "./assets/marks/cy.svg"
       },
       {
         "id": "cloud",
@@ -1735,7 +1737,8 @@
         "owner": "SYMBIOTYC",
         "logo": "SYMBIOTYC",
         "description": "Shared Cloud foundation: GROUP control plane, worker identity and registry, compute classes, public API wiki, private architecture wiki and ecosystem inventory.",
-        "href": "https://github.com/SYMBIOTYC/CLOUD"
+        "href": "https://github.com/SYMBIOTYC/CLOUD",
+        "mark": "./assets/marks/cloud.svg"
       },
       {
         "id": "animation",
@@ -1747,7 +1750,8 @@
         "owner": "SpineAnimator",
         "logo": "SpineAnimator",
         "description": "SA / SpineAnimator / 2Spine engineering domain: PSD/PSB preparation, Spine conversion, visual audit, runners, animation libraries, preview and creator workflows. Governance is owner-declared; legal/IP title is not independently verified.",
-        "href": "https://github.com/SpineAnimator/SA-wiki"
+        "href": "https://github.com/SpineAnimator/SA-wiki",
+        "mark": "./assets/marks/spine.svg"
       },
       {
         "id": "ukraine",
@@ -1759,7 +1763,8 @@
         "owner": "ukraine-devs",
         "logo": "ukraine-devs",
         "description": "Ukraine-Devs domain. GracePlan web app, browser extension, API bridge and desktop relay are source-documented. IT Work Tasks, Deal Guarantee, Multi-Garant, Edge-Garant, Cyber-Garant and Match7 remain user-declared product-family candidates awaiting canonical source mapping.",
-        "href": "https://github.com/ukraine-devs/GracePlan"
+        "href": "https://github.com/ukraine-devs/GracePlan",
+        "mark": "./assets/marks/graceplan.svg"
       },
       {
         "id": "creator",
@@ -1804,7 +1809,8 @@
         "y": 45,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/CY-cyborg_model",
-        "description": "CY i1a coding-agent family. Model repository exists; exact model provenance and production serving status remain separate checks."
+        "description": "CY i1a coding-agent family. Model repository exists; exact model provenance and production serving status remain separate checks.",
+        "mark": "./assets/marks/cy.svg"
       },
       {
         "id": "cyide",
@@ -1815,7 +1821,8 @@
         "y": 145,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/CYIDE",
-        "description": "VS Code coding-agent extension. README documents Codex binary, local adapter and CY/Kilo gateway routing."
+        "description": "VS Code coding-agent extension. README documents Codex binary, local adapter and CY/Kilo gateway routing.",
+        "mark": "./assets/marks/cy.svg"
       },
       {
         "id": "cycli",
@@ -1826,7 +1833,8 @@
         "y": 245,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/cy-cli",
-        "description": "Rust coding-agent CLI with local tools, gateway endpoint and release/install pipeline. Source and binary-release repositories are separate records."
+        "description": "Rust coding-agent CLI with local tools, gateway endpoint and release/install pipeline. Source and binary-release repositories are separate records.",
+        "mark": "./assets/marks/cy.svg"
       },
       {
         "id": "cyapi",
@@ -1837,7 +1845,8 @@
         "y": 345,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/cy-api-worker",
-        "description": "Cloudflare Worker API component. Source and Wrangler configuration exist; live endpoint health is not asserted by repository presence."
+        "description": "Cloudflare Worker API component. Source and Wrangler configuration exist; live endpoint health is not asserted by repository presence.",
+        "mark": "./assets/marks/cy.svg"
       },
       {
         "id": "plugins",
@@ -1848,7 +1857,8 @@
         "y": 45,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/PLUGINS",
-        "description": "Shared plugin/tool/skill invocation contracts and runtime. The live AMPHETAMIN MCP host exposes three read-only operations; compute writes remain gated."
+        "description": "Shared plugin/tool/skill invocation contracts and runtime. The live AMPHETAMIN MCP host exposes three read-only operations; compute writes remain gated.",
+        "mark": "./assets/marks/plugins.svg"
       },
       {
         "id": "amphet",
@@ -1859,7 +1869,8 @@
         "y": 145,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/PLUGINS/tree/main/AMPHETAMIN",
-        "description": "Cloudflare MCP Worker host with read-only GROUP health/capability/job tools and private GROUP Service Binding. Write/dispatch operations remain disabled."
+        "description": "Cloudflare MCP Worker host with read-only GROUP health/capability/job tools and private GROUP Service Binding. Write/dispatch operations remain disabled.",
+        "mark": "./assets/marks/plugins.svg"
       },
       {
         "id": "groupcp",
@@ -1870,7 +1881,8 @@
         "y": 245,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/GROUP",
-        "description": "Compute Control Plane with dedicated EU D1 binding and private AMPHETAMIN service binding. Scheduling/dispatch is not enabled."
+        "description": "Compute Control Plane with dedicated EU D1 binding and private AMPHETAMIN service binding. Scheduling/dispatch is not enabled.",
+        "mark": "./assets/marks/cloud.svg"
       },
       {
         "id": "workerreg",
@@ -1881,7 +1893,8 @@
         "y": 345,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/Worker-Registry",
-        "description": "Worker registration and acceptance contract. Runtime enrollment and persistent workers remain gated."
+        "description": "Worker registration and acceptance contract. Runtime enrollment and persistent workers remain gated.",
+        "mark": "./assets/marks/cloud.svg"
       },
       {
         "id": "cloudcpu",
@@ -1892,7 +1905,8 @@
         "y": 20,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/CLOUD-COMPUTE",
-        "description": "Compute federation workstream. Separate execution classes: ephemeral CI, CPU workers and persistent VPS; a repository is not proof of a live worker."
+        "description": "Compute federation workstream. Separate execution classes: ephemeral CI, CPU workers and persistent VPS; a repository is not proof of a live worker.",
+        "mark": "./assets/marks/cloud.svg"
       },
       {
         "id": "cloudcpu2",
@@ -1903,7 +1917,8 @@
         "y": 70,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/CLOUD-CPU",
-        "description": "CPU worker class repository; live persistent capacity is not verified."
+        "description": "CPU worker class repository; live persistent capacity is not verified.",
+        "mark": "./assets/marks/cloud.svg"
       },
       {
         "id": "cloudvps",
@@ -1914,7 +1929,8 @@
         "y": 220,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/CLOUD-VPS",
-        "description": "VPS worker class workstream; repository presence does not establish a live VPS."
+        "description": "VPS worker class workstream; repository presence does not establish a live VPS.",
+        "mark": "./assets/marks/cloud.svg"
       },
       {
         "id": "ecosystemreg",
@@ -1925,7 +1941,8 @@
         "y": 300,
         "owner": "SYMBIOTYC",
         "href": "https://github.com/SYMBIOTYC/Ecosystem-Registry",
-        "description": "Canonical asset and repository inventory. Registry rows are evidence records, not a count of legal entities or production services."
+        "description": "Canonical asset and repository inventory. Registry rows are evidence records, not a count of legal entities or production services.",
+        "mark": "./assets/marks/symbiotyc.svg"
       },
       {
         "id": "sa",
@@ -1936,7 +1953,8 @@
         "y": 495,
         "owner": "SpineAnimator",
         "href": "https://github.com/SpineAnimator/SA-wiki",
-        "description": "SA engineering and documentation domain. Charter and SA-Wiki record owner-declared governance; legal/IP transfer remains unverified."
+        "description": "SA engineering and documentation domain. Charter and SA-Wiki record owner-declared governance; legal/IP transfer remains unverified.",
+        "mark": "./assets/marks/spine.svg"
       },
       {
         "id": "2spine",
@@ -1947,7 +1965,8 @@
         "y": 595,
         "owner": "vladleopold",
         "href": "https://github.com/vladleopold/2Spine",
-        "description": "macOS project preparation and conversion tool documented in README. Repository owner and strategic governance owner are distinct."
+        "description": "macOS project preparation and conversion tool documented in README. Repository owner and strategic governance owner are distinct.",
+        "mark": "./assets/marks/2spine.svg"
       },
       {
         "id": "3spine",
@@ -1958,7 +1977,8 @@
         "y": 695,
         "owner": "vladleopold",
         "href": "https://github.com/vladleopold/3Spine",
-        "description": "Public browser UI with a separately hosted/private converter engine. Relationship to group portfolio requires explicit confirmation."
+        "description": "Public browser UI with a separately hosted/private converter engine. Relationship to group portfolio requires explicit confirmation.",
+        "mark": "./assets/marks/3spine.svg"
       },
       {
         "id": "spinelink",
@@ -1969,7 +1989,8 @@
         "y": 45,
         "owner": "vladleopold",
         "href": "https://spine-link.vercel.app",
-        "description": "Online Spine preview and portfolio. User-supplied production URL; GitHub repository is under personal owner scope. Governance and IP evidence must be kept distinct."
+        "description": "Online Spine preview and portfolio. User-supplied production URL; GitHub repository is under personal owner scope. Governance and IP evidence must be kept distinct.",
+        "mark": "./assets/marks/spine.svg"
       },
       {
         "id": "sascripts",
@@ -1980,7 +2001,8 @@
         "y": 145,
         "owner": "SpineAnimator",
         "href": "https://github.com/SpineAnimator/spine-scripts",
-        "description": "Spine scripts and public ephemeral CI/export wrappers; public CI is not persistent compute."
+        "description": "Spine scripts and public ephemeral CI/export wrappers; public CI is not persistent compute.",
+        "mark": "./assets/marks/spine.svg"
       },
       {
         "id": "grace",
@@ -1991,7 +2013,8 @@
         "y": 570,
         "owner": "ukraine-devs",
         "href": "https://graceplanner.vercel.app",
-        "description": "GracePlan web application with API bridge, browser extension and desktop relay documented in repository."
+        "description": "GracePlan web application with API bridge, browser extension and desktop relay documented in repository.",
+        "mark": "./assets/marks/graceplan.svg"
       },
       {
         "id": "gracebridge",
@@ -2002,7 +2025,8 @@
         "y": 670,
         "owner": "ukraine-devs",
         "href": "https://github.com/ukraine-devs/GracePlan",
-        "description": "Source documents a relay that drives Chromium and interacts with the ChatGPT page. It is not evidence of an official OpenAI partnership or API integration."
+        "description": "Source documents a relay that drives Chromium and interacts with the ChatGPT page. It is not evidence of an official OpenAI partnership or API integration.",
+        "mark": "./assets/marks/graceplan.svg"
       },
       {
         "id": "guarantee",
