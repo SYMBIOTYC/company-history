@@ -1,8 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
 
 const map = JSON.parse(await readFile(new URL('../data/company-map.json', import.meta.url), 'utf8'));
+const ecosystem = JSON.parse(await readFile(new URL('../data/ecosystem.json', import.meta.url), 'utf8'));
 const locales = ['en','uk','ru','fr','it','es','zh','ko','ja','nl','pl','en-AU','vi','de'];
 
 test('company map contains every requested language', () => {
@@ -40,4 +42,29 @@ test('service and technology routes are explicitly classified', () => {
 test('external links are absolute URLs and legal M&A is not invented', () => {
   for (const link of map.links) assert.match(link.url, /^https:\/\//);
   assert.equal(map.transactions.filter(t => t.status === 'completed').length, 0);
+});
+
+test('all 85 repository records have audited GitHub creation dates', () => {
+  assert.equal(ecosystem.repositories.length, 85);
+  for (const repo of ecosystem.repositories) {
+    assert.match(repo.created_at_utc, /^\\d{4}-\\d{2}-\\d{2}T/);
+    assert.equal(repo.metadata_verified_utc, '2026-12-02');
+  }
+  assert.equal(ecosystem.assets.length, 72);
+});
+
+test('all five site surfaces exist, use the shared locale selector and correct themes', async () => {
+  for (const [file, theme] of [['index.html','dark-page'],['structure.html','light-page'],['timeline.html','light-page'],['integrations.html','light-page'],['portfolio.html','light-page']]) {
+    const html = await readFile(new URL('../' + file, import.meta.url), 'utf8');
+    assert.ok(html.includes('data-lang-select'), file + ' missing language selector');
+    assert.ok(html.includes(theme), file + ' has wrong theme');
+    assert.ok(html.includes('assets/site.js'), file + ' missing app bundle');
+  }
+  const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  assert.ok(home.includes('id="groupGraph"'));
+  assert.ok(home.includes('id="graphFilters"'));
+});
+
+test('browser application JavaScript parses successfully', () => {
+  execFileSync(process.execPath, ['--check', new URL('../assets/site.js', import.meta.url).pathname]);
 });
