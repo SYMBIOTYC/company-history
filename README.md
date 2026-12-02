@@ -25,7 +25,7 @@ English, Ukrainian, Russian, French, Italian, Spanish, Simplified Chinese, Korea
 - `CHRONOLOGY.md` — detailed evidence chronology and governance/transaction policy.
 - `llms.txt`, `sitemap.xml`, `robots.txt` — machine-readable discovery and crawl entry points.
 - `assets/marks/` — custom visual wordmarks used for product nodes; GitHub avatars are used only as source-owner identity markers.
-- `.github/workflows/pages.yml` — validates the data contract with Node's built-in test runner before deploying Pages.
+- `.github/workflows/pages.yml` — validates the data contract with Node's built-in test runner. GitHub's repository Pages workflow builds and deploys the main branch.
 
 ## Evidence rules
 Repository origin, product launch, strategic inclusion, technical integration, production readiness, legal ownership and IP transfer are separate evidence classes. The 2026-11-27 group charter establishes a strategic consolidation scope; it is not evidence of a completed legal merger or acquisition. Legal completion dates remain unknown until primary corporate evidence is added.
@@ -40,4 +40,4 @@ npm test
 node --check assets/site.js
 ```
 
-Pages publication is gated by the data-contract test suite. The tests validate locale coverage, graph edge integrity, event provenance fields, integration routes, transaction-state safeguards and repository date coverage.
+The data-contract test suite runs on each main-branch push. GitHub Pages uses the repository's configured automatic Pages build/deployment workflow. The tests validate locale coverage, graph edge integrity, event provenance fields, integration routes, transaction-state safeguards, repository date coverage and sector landing pages.
