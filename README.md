@@ -1,18 +1,42 @@
-# SYMBIOTYC Group — Company History
+# SYMBIOTYC Group — Company History & Interactive Ecosystem Map
 
-Minimalist, source-backed company chronology and ecosystem map.
+Multilingual corporate-history, sector map, service-route and evidence register for the SYMBIOTYC ecosystem.
 
-- Website: https://symbiotyc.github.io/company-history/
-- Canonical asset and repository inventory: https://github.com/SYMBIOTYC/Ecosystem-Registry
-- Group architecture and consolidation charter: https://github.com/SYMBIOTYC/SYMBIOTYC-CLOUD-WIKI
+## Public surfaces
+- Main SYMBIOTYC portal: https://symbiotyc.vercel.app/
+- Company History (dark interactive homepage): https://symbiotyc.github.io/company-history/
+- Group structure and capability map: https://symbiotyc.github.io/company-history/structure.html
+- Timeline and strategic consolidation / M&A ledger: https://symbiotyc.github.io/company-history/timeline.html
+- Technology and service integration routes: https://symbiotyc.github.io/company-history/integrations.html
+- Searchable asset and repository portfolio: https://symbiotyc.github.io/company-history/portfolio.html
 
-Contents:
-- index.html — responsive searchable website (Russian).
-- data/ecosystem.json — dated snapshot of all asset and repository records from the canonical registry.
-- CHRONOLOGY.md — evidence notes and chronology.
-- .github/workflows/pages.yml — GitHub Pages deployment through GitHub Actions.
+## Languages
+English, Ukrainian, Russian, French, Italian, Spanish, Simplified Chinese, Korean, Japanese, Dutch, Polish, Australian English, Vietnamese and German. The selector is shared across all pages. Russian is the default locale.
 
-Evidence policy:
-Repository existence, source code, CI, configured integrations, deployed services, legal ownership and IP ownership are separate evidence classes. Strategic consolidation is not represented as a completed legal merger or acquisition. Unknown dates and unverified ownership remain unknown.
+## Site architecture
+- `index.html` — dark homepage with animated interactive SVG organization graph, node inspection, branch filters, group domains and timeline summary.
+- `structure.html` — light sector/capability page.
+- `timeline.html` — light source-backed chronology and strategic-scope / M&A ledger.
+- `integrations.html` — light product, library, API, agent and compute service routes.
+- `portfolio.html` — light searchable inventory of all 72 asset and 85 repository records.
+- `data/company-map.json` — graph nodes/edges, routes, dated milestones, strategic-scope register, 14 locale dictionaries and link network.
+- `data/ecosystem.json` — registry snapshot with GitHub repository creation dates audited for all 85 records on 2026-12-02.
+- `CHRONOLOGY.md` — detailed evidence chronology and governance/transaction policy.
+- `llms.txt`, `sitemap.xml`, `robots.txt` — machine-readable discovery and crawl entry points.
+- `assets/marks/` — custom visual wordmarks used for product nodes; GitHub avatars are used only as source-owner identity markers.
+- `.github/workflows/pages.yml` — validates the data contract with Node's built-in test runner before deploying Pages.
 
-Refresh data/ecosystem.json from the canonical registry, update its snapshot date and evidence links, then commit to main. The Pages workflow deploys on every push to main.
+## Evidence rules
+Repository origin, product launch, strategic inclusion, technical integration, production readiness, legal ownership and IP transfer are separate evidence classes. The 2026-11-27 group charter establishes a strategic consolidation scope; it is not evidence of a completed legal merger or acquisition. Legal completion dates remain unknown until primary corporate evidence is added.
+
+The 85 repository records are split into 19 SYMBIOTYC, 18 SpineAnimator, 44 personal-owner vladleopold, 2 ukraine-devs and 2 external catalog repositories. Personal-owner and external repositories are not automatically treated as group-owned. The 72 asset records are not a count of companies or production services.
+
+## Development and verification
+Node.js 22 is sufficient; no third-party package dependencies are required.
+
+```bash
+npm test
+node --check assets/site.js
+```
+
+Pages publication is gated by the data-contract test suite. The tests validate locale coverage, graph edge integrity, event provenance fields, integration routes, transaction-state safeguards and repository date coverage.
