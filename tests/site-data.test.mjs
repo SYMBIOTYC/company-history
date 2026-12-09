@@ -59,7 +59,7 @@ test('all 86 repository records reconcile to the canonical snapshot and retain c
     'awesome-selfhosted': 2
   });
   for (const repo of ecosystem.repositories) {
-    assert.match(repo.created_at_utc, /^\\d{4}-\\d{2}-\\d{2}T/);
+    assert.match(repo.created_at_utc, /^\d{4}-\d{2}-\d{2}T/);
     assert.match(repo.metadata_verified_utc, /^2026-12-0[29]$/);
   }
   const companyHistory = ecosystem.repositories.find(repo => repo.repository === 'SYMBIOTYC/company-history');
@@ -78,7 +78,7 @@ test('all locale portfolio copy and evidence footers use the reconciled snapshot
   }
   const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
   const portfolio = await readFile(new URL('../portfolio.html', import.meta.url), 'utf8');
-  assert.match(home, /id="repoCount">86<\\/strong>/);
+  assert.ok(home.includes('<strong id="repoCount">86</strong>'));
   assert.ok(portfolio.includes('72 asset records and 86 repository records'));
   assert.ok(portfolio.includes('158 records'));
 });
@@ -156,7 +156,7 @@ test('all site footers, language controls and sector SEO descriptions are locali
     for (const [url,key] of Object.entries(urlToKey)) {
       if (html.includes('href="' + url + '"')) assert.ok(html.includes('data-i18n="' + key + '"'), page + ' footer link missing ' + key);
     }
-    if (/Snapshot: 2026-12-\\d{2}/.test(html)) assert.ok(html.includes('data-i18n="snapshotLine"'), page + ' evidence snapshot is not localized');
+    if (/Snapshot: 2026-12-\d{2}/.test(html)) assert.ok(html.includes('data-i18n="snapshotLine"'), page + ' evidence snapshot is not localized');
   }
   for (const locale of locales) for (const key of keys) assert.ok(map.i18n[locale][key], locale + ' missing footer translation ' + key);
   assert.ok(app.includes("page==='sector'?sectorDescKey"), 'sector description metadata must use sector copy');
