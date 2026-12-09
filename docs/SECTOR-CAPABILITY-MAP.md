@@ -1,8 +1,8 @@
 # SYMBIOTYC Group — Sector and Capability Map
 
-**Snapshot:** 2026-12-02  
+**Snapshot:** 2026-12-09  
 **Asset inventory:** 72 records  
-**Repository inventory:** 85 records (all 85 GitHub creation dates audited on 2026-12-02)
+**Repository inventory:** 86 records (85 existing creation dates audited on 2026-12-02; Company History metadata checked on 2026-12-09)
 
 ## Group-level design
 
