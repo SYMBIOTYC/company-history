@@ -19,9 +19,9 @@ English, Ukrainian, Russian, French, Italian, Spanish, Simplified Chinese, Korea
 - `structure.html` — light sector/capability page.
 - `timeline.html` — light source-backed chronology and strategic-scope / M&A ledger.
 - `integrations.html` — light product, library, API, agent and compute service routes.
-- `portfolio.html` — light searchable inventory of all 72 asset and 85 repository records.
+- `portfolio.html` — light searchable inventory of all 72 asset and 86 repository records.
 - `data/company-map.json` — graph nodes/edges, routes, dated milestones, strategic-scope register, 14 locale dictionaries, seven dedicated sector landing pages and link network.
-- `data/ecosystem.json` — registry snapshot with GitHub repository creation dates audited for all 85 records on 2026-12-02.
+- `data/ecosystem.json` — registry snapshot with GitHub repository creation dates for all 86 records; the 85 pre-existing records were audited on 2026-12-02 and SYMBIOTYC/company-history metadata was checked on 2026-12-09.
 - `CHRONOLOGY.md` — detailed evidence chronology and governance/transaction policy.
 - `llms.txt`, `sitemap.xml`, `robots.txt` — machine-readable discovery and crawl entry points.
 - `assets/marks/` — custom visual wordmarks used for product nodes; GitHub avatars are used only as source-owner identity markers.
@@ -30,7 +30,7 @@ English, Ukrainian, Russian, French, Italian, Spanish, Simplified Chinese, Korea
 ## Evidence rules
 Repository origin, product launch, strategic inclusion, technical integration, production readiness, legal ownership and IP transfer are separate evidence classes. The 2026-11-27 group charter establishes a strategic consolidation scope; it is not evidence of a completed legal merger or acquisition. Legal completion dates remain unknown until primary corporate evidence is added.
 
-The 85 repository records are split into 19 SYMBIOTYC, 18 SpineAnimator, 44 personal-owner vladleopold, 2 ukraine-devs and 2 external catalog repositories. Personal-owner and external repositories are not automatically treated as group-owned. The 72 asset records are not a count of companies or production services.
+The 86 repository records are split into 20 SYMBIOTYC, 18 SpineAnimator, 44 personal-owner vladleopold, 2 ukraine-devs and 2 external catalog repositories. Personal-owner and external repositories are not automatically treated as group-owned. The 72 asset records are not a count of companies or production services.
 
 ## Development and verification
 Node.js 22 is sufficient; no third-party package dependencies are required.

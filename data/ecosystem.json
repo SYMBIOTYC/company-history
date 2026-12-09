@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-02",
+  "snapshot": "2026-12-09",
   "source": "https://github.com/SYMBIOTYC/Ecosystem-Registry",
   "assets": [
     {
@@ -2103,6 +2103,18 @@
       "last_verified_utc": "2026-12-02",
       "created_at_utc": "2026-11-27T20:42:23Z",
       "metadata_verified_utc": "2026-12-02"
+    },
+    {
+      "owner": "SYMBIOTYC",
+      "repository": "SYMBIOTYC/company-history",
+      "visibility": "public",
+      "group": "SYMBIOTYC",
+      "notes": "Corporate history, sector map, public portal and ecosystem integration-route inventory; repository and README verified 2026-12-03.",
+      "evidence_url": "https://github.com/SYMBIOTYC/company-history",
+      "lifecycle_status": "DEVELOPMENT",
+      "last_verified_utc": "2026-12-03",
+      "created_at_utc": "2026-12-02T17:21:29Z",
+      "metadata_verified_utc": "2026-12-09"
     }
   ],
   "events": [
@@ -2286,11 +2298,11 @@
     }
   ],
   "methodology": {
-    "snapshot": "2026-12-02",
+    "snapshot": "2026-12-09",
     "date_policy": "Dates labelled repository-origin come from GitHub repository created_at metadata. Commit dates come from Git commit metadata. Neither is treated as company founding, product launch, acquisition or merger date.",
     "mna_policy": "No completed legal merger, acquisition, equity transfer or IP transfer is asserted without primary documentary evidence. No partnership agreement is asserted from a repository link or technical integration.",
     "owner_policy": "GitHub repository owner, strategic governance owner, operator and legal/IP owner remain separate fields.",
     "status_policy": "Repository existence, source code, CI, configured deployment, live health and end-to-end production acceptance are distinct evidence levels.",
-    "repository_date_policy": "created_at_utc is sourced from GitHub repository metadata and means repository creation only; it is not a company founding, product launch, acquisition or production date. metadata_verified_utc records the audit date. All 85 repository records were checked on 2026-12-02."
+    "repository_date_policy": "created_at_utc is sourced from GitHub repository created_at metadata and means repository creation only; it is not a company founding, product launch, acquisition or production date. metadata_verified_utc records the date the metadata was checked. The 85 pre-existing repository records were checked on 2026-12-02; the newly reconciled SYMBIOTYC/company-history record was checked on 2026-12-09."
   }
 }

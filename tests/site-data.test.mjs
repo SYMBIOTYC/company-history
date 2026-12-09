@@ -44,13 +44,43 @@ test('external links are absolute URLs and legal M&A is not invented', () => {
   assert.equal(map.transactions.filter(t => t.status === 'completed').length, 0);
 });
 
-test('all 85 repository records have audited GitHub creation dates', () => {
-  assert.equal(ecosystem.repositories.length, 85);
+test('all 86 repository records reconcile to the canonical snapshot and retain creation-date provenance', () => {
+  assert.equal(ecosystem.snapshot, '2026-12-09');
+  assert.equal(ecosystem.repositories.length, 86);
+  const ownerCounts = ecosystem.repositories.reduce((counts, repo) => {
+    counts[repo.owner] = (counts[repo.owner] || 0) + 1;
+    return counts;
+  }, {});
+  assert.deepEqual(ownerCounts, {
+    SYMBIOTYC: 20,
+    SpineAnimator: 18,
+    vladleopold: 44,
+    'ukraine-devs': 2,
+    'awesome-selfhosted': 2
+  });
   for (const repo of ecosystem.repositories) {
     assert.match(repo.created_at_utc, /^\d{4}-\d{2}-\d{2}T/);
-    assert.equal(repo.metadata_verified_utc, '2026-12-02');
+    assert.match(repo.metadata_verified_utc, /^2026-12-0[29]$/);
   }
+  const companyHistory = ecosystem.repositories.find(repo => repo.repository === 'SYMBIOTYC/company-history');
+  assert.ok(companyHistory, 'newly reconciled SYMBIOTYC/company-history record must be present');
+  assert.equal(companyHistory.created_at_utc, '2026-12-02T17:21:29Z');
+  assert.equal(companyHistory.metadata_verified_utc, '2026-12-09');
+  assert.equal(ecosystem.repositories.filter(repo => repo.metadata_verified_utc === '2026-12-02').length, 85);
   assert.equal(ecosystem.assets.length, 72);
+});
+
+test('all locale portfolio copy and evidence footers use the reconciled snapshot', async () => {
+  assert.equal(map.snapshot, '2026-12-09');
+  for (const locale of locales) {
+    assert.ok(map.i18n[locale].portfolioText.includes('86'), locale + ' portfolio copy must show 86 repositories');
+    assert.ok(map.i18n[locale].snapshotLine.includes('2026-12-09'), locale + ' snapshot footer must use 2026-12-09');
+  }
+  const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  const portfolio = await readFile(new URL('../portfolio.html', import.meta.url), 'utf8');
+  assert.ok(home.includes('<strong id="repoCount">86</strong>'));
+  assert.ok(portfolio.includes('72 asset records and 86 repository records'));
+  assert.ok(portfolio.includes('158 records'));
 });
 
 test('all five site surfaces exist, use the shared locale selector and correct themes', async () => {
@@ -126,7 +156,7 @@ test('all site footers, language controls and sector SEO descriptions are locali
     for (const [url,key] of Object.entries(urlToKey)) {
       if (html.includes('href="' + url + '"')) assert.ok(html.includes('data-i18n="' + key + '"'), page + ' footer link missing ' + key);
     }
-    if (html.includes('Snapshot: 2026-12-02')) assert.ok(html.includes('data-i18n="snapshotLine"'), page + ' evidence snapshot is not localized');
+    if (/Snapshot: 2026-12-\d{2}/.test(html)) assert.ok(html.includes('data-i18n="snapshotLine"'), page + ' evidence snapshot is not localized');
   }
   for (const locale of locales) for (const key of keys) assert.ok(map.i18n[locale][key], locale + ' missing footer translation ' + key);
   assert.ok(app.includes("page==='sector'?sectorDescKey"), 'sector description metadata must use sector copy');
