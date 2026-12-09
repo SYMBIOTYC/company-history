@@ -1,6 +1,7 @@
 # Search, Multilingual and AI-Agent Discovery
 
 **Public site:** https://symbiotyc.github.io/company-history/  
+**Inventory snapshot:** 2026-12-09  
 **Main portal:** https://symbiotyc.vercel.app/
 
 ## Discovery surfaces
@@ -8,7 +9,7 @@
 - `robots.txt` — crawl policy and sitemap reference.
 - `llms.txt` — concise AI-agent orientation and canonical sources.
 - `data/company-map.json` — structured graph, sector descriptions, milestones, transaction status, routes, links and locale dictionaries.
-- `data/ecosystem.json` — complete 72-asset / 85-repository snapshot and GitHub repository-origin dates.
+- `data/ecosystem.json` — complete 72-asset / 86-repository snapshot and GitHub repository-origin dates.
 - JSON-LD — Organization, CollectionPage and Article metadata, including dedicated sector pages.
 - Internal links — main portal, product sites, engineering Wikis, API documentation, registry and source repositories.
 
