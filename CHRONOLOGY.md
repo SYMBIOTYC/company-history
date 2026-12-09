@@ -1,6 +1,6 @@
 # SYMBIOTYC Group — Corporate Scope, Technology Map and Evidence Chronology
 
-**Evidence snapshot:** 2026-12-02  
+**Evidence snapshot:** 2026-12-09  
 **Primary portal:** https://symbiotyc.vercel.app/  
 **Interactive group map:** https://symbiotyc.github.io/company-history/  
 **Canonical asset register:** https://github.com/SYMBIOTYC/Ecosystem-Registry  
@@ -123,16 +123,16 @@ The external catalog includes SearXNG, Meilisearch, OpenSearch, Ollama, Open Web
 
 ## 6. Repository inventory — full date audit
 
-The current inventory snapshot contains **72 asset records and 85 repository records**. All **85 repository records** have a GitHub `created_at` date checked on 2026-12-02 and stored as `created_at_utc` in `data/ecosystem.json`.
+The current inventory snapshot contains **72 asset records and 86 repository records**. All 86 repository records have a GitHub `created_at` timestamp in `data/ecosystem.json`: the 85 pre-existing records were audited on 2026-12-02, and the newly reconciled `SYMBIOTYC/company-history` record has its creation timestamp checked on 2026-12-09.
 
 | Owner scope | Repository records | Interpretation |
 |---|---:|---|
-| SYMBIOTYC | 19 | Group Cloud, CY, plugin and platform repositories |
+| SYMBIOTYC | 20 | Group Cloud, CY, plugin and platform repositories, including Company History |
 | SpineAnimator | 18 | SA / animation engineering and documentation |
 | vladleopold | 44 | Personal-owner candidate inventory; not automatically group-owned |
 | ukraine-devs | 2 | GracePlan and Wiki |
 | awesome-selfhosted | 2 | External catalogue source and data |
-| **Total** | **85** | Repository metadata records, not companies or production services |
+| **Total** | **86** | Repository metadata records, not companies or production services |
 
 The date audit is a repository-origin audit only. It does not establish company incorporation, product launch, operational deployment, acquisition or IP title.
 
