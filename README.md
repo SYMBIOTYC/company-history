@@ -41,3 +41,19 @@ node --check assets/site.js
 ```
 
 The data-contract test suite runs on each main-branch push. GitHub Pages uses the repository's configured automatic Pages build/deployment workflow. The tests validate locale coverage, graph edge integrity, event provenance fields, integration routes, transaction-state safeguards, repository date coverage and sector landing pages.
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- Company History / organization-sector Wiki mapping: **UNMAPPED** — no authoritative company-history sector page was verified in the public API Wiki or private Wiki tree.
+- Remediation owner: SYMBIOTYC Documentation Governance
+- Remediation: identify or publish the canonical organization-history sector page before marking this repository compliant.
+
+### Ownership
+- Corporate history and public ecosystem-map source: this repository
+- Public platform contracts and component catalog: SYMBIOTYC/CLOUD
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
